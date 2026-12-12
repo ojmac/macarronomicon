@@ -3205,6 +3205,106 @@
     "porque": "Cuerpo y untuosidad para la nata, con frescura para que la miel no empalague.",
     "alt": "Riesling semiseco."
    }
+  },
+  {
+   "id": "moje-majao",
+   "apodo": "El Moje que lo Moja Todo",
+   "titulo": "Moje majao extremeño",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Base batida de tomate, pan mojado y un huevo poco frito con su aceite, con vinagre, y por encima dados de tomate, cebolla, manzana, pimiento y pepino.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Base batida"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates maduros"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "barra de pan, mojada en agua"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva virgen extra (para freír el huevo)"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "sal (rasa)"
+    },
+    {
+     "cant": 3.5,
+     "ud": "cda",
+     "nombre": "vinagre (3-4)"
+    },
+    {
+     "seccion": "En dados, al gusto"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "manzana"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento rojo y/o verde"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pepino"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Mojar el pan",
+     "texto": "Pon la media barra en agua para que se empape y escúrrela un poco.",
+     "seg": 300
+    },
+    {
+     "titulo": "Huevo poco frito",
+     "texto": "Fríe el huevo en los 200 ml de aceite, poco hecho, con la yema cruda. Deja que el aceite se temple.",
+     "seg": 90
+    },
+    {
+     "titulo": "Batir",
+     "texto": "En el vaso de la batidora: los tomates, el pan, el huevo con todo su aceite, la sal y el vinagre. Bate bien hasta que quede una crema fina."
+    },
+    {
+     "titulo": "Los dados",
+     "texto": "Corta en dados pequeños el tomate, la cebolla, la manzana, el pimiento y el pepino."
+    },
+    {
+     "titulo": "Mezclar y servir",
+     "texto": "Echa los dados por encima o mézclalos con la crema. Prueba de sal y vinagre, y a mojar pan."
+    }
+   ],
+   "notas": [
+    "Bien frío está aún mejor: una hora de nevera.",
+    "Al ir con huevo poco hecho, se toma en el día y siempre en frío."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Blanco de Ribera del Guadiana (pardina o cayetana)",
+    "porque": "Vino de la tierra, fresco y ligero para el vinagre y la verdura cruda.",
+    "alt": "Cerveza bien fría o un fino."
+   }
   }
  ]
 }
