@@ -3768,6 +3768,126 @@
     "porque": "Tiene cuerpo para la carne y la bechamel, y la fruta le va bien al comino y a la berenjena.",
     "alt": "Garnacha joven."
    }
+  },
+  {
+   "id": "guiso-ternera",
+   "apodo": "La ternera que se echó la siesta en la olla",
+   "titulo": "Guiso de ternera con verduras y setas secas",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Ternera en tacos a fuego lento con sofrito de verduras, tomate, laurel y setas deshidratadas que le dan fondo al caldo.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h",
+   "foto": "fotos/guiso-ternera.jpg",
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "ternera para guisar en tacos (morcillo, aguja o babilla)"
+    },
+    {
+     "cant": 20,
+     "ud": "g",
+     "nombre": "setas secas (boletus, colmenillas o shiitake)"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en dados"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro en rodajas"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento rojo en dados"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde italiano en dados"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates maduros rallados"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "vino tinto o blanco"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "caldo de carne o agua"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "tomillo, sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Hidratar setas",
+     "texto": "Pon las setas en agua tibia. Guarda el agua colada: va al guiso.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Sellar",
+     "texto": "Salpimienta y enharina la carne. Dórala por tandas a fuego fuerte y resérvala.",
+     "seg": 480
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "En el mismo aceite, cebolla, puerro, zanahoria, pimientos y ajo hasta que estén blandos. Añade el tomate y deja que se reduzca.",
+     "seg": 900
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Vuelve la carne, moja con el vino y deja que se evapore el alcohol.",
+     "seg": 180
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Setas, su agua, caldo hasta casi cubrir, laurel y tomillo. Tapa a fuego bajo hasta que la carne se deshaga al apretarla. En olla exprés, unos 30 min.",
+     "seg": 5400
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Rectifica de sal. Si el caldo está claro, destapa unos minutos para que espese. Mejor dejarlo reposar.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Al día siguiente está todavía mejor.",
+    "Le van patatas fritas en dados al final, o arroz blanco."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Rioja crianza o Bierzo mencía",
+    "porque": "Tiene taninos suaves para la ternera y notas terrosas que casan con las setas.",
+    "alt": "Tempranillo joven."
+   }
   }
  ]
 }
