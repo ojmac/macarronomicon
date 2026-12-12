@@ -2812,6 +2812,129 @@
     "porque": "Fruta y frescura para la grasa del bacon, sin tapar la judía.",
     "alt": "Un blanco con cuerpo de xarel·lo, o cerveza."
    }
+  },
+  {
+   "id": "risotto-boletus",
+   "titulo": "Risotto de boletus",
+   "categoria": "Masas y arroces",
+   "descripcion": "Boletus frescos dorados aparte, arroz cazo a cazo con caldo de pollo y una mantecatura de parmesano, mantequilla, perejil y un golpe de limón.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 320,
+     "ud": "g",
+     "nombre": "arroz para risotto (carnaroli, arborio o redondo)"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "boletus frescos en láminas de 7-8 mm"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada muy fina"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo picado"
+    },
+    {
+     "cant": 110,
+     "ud": "ml",
+     "nombre": "vino blanco (¾ de copa)"
+    },
+    {
+     "cant": 1,
+     "ud": "l",
+     "nombre": "caldo de pollo, de cocido o de pastilla (o vegetal)"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "mantequilla para pochar"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Para mantecar, fuera del fuego"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "parmigiano rallado"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "mantequilla fría"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "perejil fresco picado"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "limón (zumo), el truco"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Dorar los boletus",
+     "texto": "Calienta el aceite y tuesta el ajo a fuego medio. Sube el fuego, echa los boletus, sal y pimienta, y dóralos. Apártalos y resérvalos.",
+     "seg": 600
+    },
+    {
+     "titulo": "Pochar la cebolla",
+     "texto": "En otra sartén o cazuela, la mantequilla con un poco de aceite y la cebolla muy fina, a fuego medio-bajo hasta que esté blanda y transparente.",
+     "seg": 780
+    },
+    {
+     "titulo": "Caldo hirviendo",
+     "texto": "Pon el caldo a hervir en un cazo al lado y mantenlo caliente todo el rato."
+    },
+    {
+     "titulo": "Tostar el arroz",
+     "texto": "Echa el arroz y tuéstalo removiendo hasta que se vea transparente por los bordes.",
+     "seg": 120
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Echa el vino y remueve hasta que se seque."
+    },
+    {
+     "titulo": "Caldo cazo a cazo",
+     "texto": "Cazo y medio de caldo y remueve; cuando se seque, otro cazo, y así. Que quede bastante seco al final, no caldoso.",
+     "seg": 1080
+    },
+    {
+     "titulo": "Boletus de vuelta",
+     "texto": "En los últimos minutos, devuelve los boletus reservados y mezcla para que se calienten."
+    },
+    {
+     "titulo": "Mantecar",
+     "texto": "Fuera del fuego: el parmesano, la mantequilla fría, el perejil y, si quieres, el zumo de medio limón. Remueve con energía hasta que quede cremoso. ¡Buen provecho!"
+    }
+   ],
+   "notas": [
+    "Con boletus secos (unos 40 g hidratados 20 min en agua templada) también sale; añade el agua de remojo colada al caldo.",
+    "El risotto se come recién hecho. Si sobra, al día siguiente aplastado y dorado en sartén con mantequilla."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Mencía del Bierzo o un Pinot noir",
+    "porque": "Tinto ligero con notas terrosas que casa con el boletus, y acidez para la mantequilla y el parmesano.",
+    "alt": "Godello fermentado en barrica."
+   }
   }
  ]
 }
