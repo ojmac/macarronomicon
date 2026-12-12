@@ -4138,10 +4138,10 @@
    "apodo": "Cocido de tres vuelcos y siesta obligada",
    "titulo": "Cocido con pelotas",
    "categoria": "Guisos y cuchara",
-   "descripcion": "Versión básica, pendiente de afinar. Garbanzos, carnes, verduras, repollo con patata y pelotas, todo servido por vuelcos.",
+   "descripcion": "Versión básica, pendiente de afinar. Cocido en olla exprés: carnes, garbanzos, verduras, repollo con patata y pelotas, servido por vuelcos.",
    "raciones": 6,
    "unidad": "raciones",
-   "tiempo": "3 h 30 min",
+   "tiempo": "1 h 30 min (olla exprés)",
    "foto": "fotos/cocido.jpg",
    "ingredientes": [
     {
@@ -4250,28 +4250,29 @@
    ],
    "pasos": [
     {
-     "titulo": "Carnes",
-     "texto": "Carnes, tocino, jamón y huesos en agua fría. Al hervir, espuma bien.",
-     "seg": 900
+     "titulo": "Espumar",
+     "texto": "Carnes, tocino, jamón y huesos en agua fría en la olla exprés, sin tapar. Al hervir, espuma bien.",
+     "seg": 600
     },
     {
-     "titulo": "Garbanzos",
-     "texto": "Echa los garbanzos con el agua ya hirviendo, dentro de una malla si quieres. Fuego suave y sin cortar el hervor; si hace falta agua, que sea caliente.",
-     "seg": 5400
-    },
-    {
-     "titulo": "Pelotas",
-     "texto": "Mezcla carne, pan, huevo, ajo, perejil y sal, con caldo hasta que se puedan formar bolas firmes. Échalas a la olla junto con las verduras de caldo.",
-     "seg": 2400
+     "titulo": "Garbanzos y carnes",
+     "texto": "Echa los garbanzos (en malla si quieres) con el agua hirviendo. Cierra la olla y cuece a presión desde que sube la válvula.",
+     "seg": 1800
     },
     {
      "titulo": "Verduras",
-     "texto": "Zanahoria, nabo, puerro y judías verdes a la olla hasta que estén tiernas. Aparte, cuece el chorizo y la morcilla para que no tiñan el caldo."
+     "texto": "Abre cuando haya bajado la presión. Añade zanahoria, nabo, puerro y judías planas y cuece a presión un poco más. Chorizo y morcilla, aparte, para que no tiñan el caldo.",
+     "seg": 480
+    },
+    {
+     "titulo": "Pelotas",
+     "texto": "Mezcla la carne, el pan, el huevo, el ajo, el perejil y la sal, con caldo hasta que se puedan formar bolas firmes. Cuécelas en el caldo sin tapar hasta que estén hechas.",
+     "seg": 1200
     },
     {
      "titulo": "Repollo y patata",
-     "texto": "Cuece el repollo y las patatas en agua con sal o con caldo. Escurre y rehógalos con ajo frito y pimentón.",
-     "seg": 1500
+     "texto": "En otra olla, cuece el repollo y las patatas con agua o caldo. Escurre y rehógalos con ajo frito y pimentón.",
+     "seg": 1200
     },
     {
      "titulo": "Vuelcos",
