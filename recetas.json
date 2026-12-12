@@ -1426,7 +1426,7 @@
    "raciones": 4,
    "unidad": "raciones de lasaña",
    "tiempo": "55 min",
-   "foto": null,
+   "foto": "fotos/tomate-frito.jpg",
    "ingredientes": [
     {
      "cant": 400,
