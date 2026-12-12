@@ -4024,30 +4024,25 @@
    }
   },
   {
-   "id": "patatas-riojana-costillas",
-   "apodo": "Costillas de paso por La Rioja",
-   "titulo": "Patatas a la riojana con costillas",
+   "id": "patatas-riojana",
+   "apodo": "La riojana sin trampa",
+   "titulo": "Patatas a la riojana",
    "categoria": "Guisos y cuchara",
-   "descripcion": "Patata chascada con chorizo y costilla de cerdo en un caldo rojo de pimentón y carne de choricero. Cuchara de las de mojar pan.",
+   "descripcion": "La de toda la vida: patata chascada, chorizo, ajo y pimiento choricero en un caldo rojo y espesito. Sin carne de más.",
    "raciones": 4,
    "unidad": "raciones",
-   "tiempo": "1 h 15 min",
-   "foto": "fotos/patatas-riojana-costillas.jpg",
+   "tiempo": "55 min",
+   "foto": "fotos/patatas-riojana.jpg",
    "ingredientes": [
-    {
-     "cant": 600,
-     "ud": "g",
-     "nombre": "costilla de cerdo troceada"
-    },
-    {
-     "cant": 200,
-     "ud": "g",
-     "nombre": "chorizo fresco o semicurado en rodajas gruesas"
-    },
     {
      "cant": 1,
      "ud": "kg",
-     "nombre": "patatas"
+     "nombre": "patatas (mejor viejas, de guisar)"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "chorizo riojano fresco o semicurado en rodajas gruesas"
     },
     {
      "cant": 1,
@@ -4062,12 +4057,11 @@
      "nombre": "dientes de ajo picados"
     },
     {
-     "cant": 1,
-     "ud": "cda",
-     "nombre": "carne de pimiento choricero"
+     "cant": 2,
+     "nombre": "pimientos choriceros secos (o 2 cda de carne de choricero)"
     },
     {
-     "cant": 2,
+     "cant": 1,
      "ud": "cdta",
      "nombre": "pimentón dulce de la Vera"
     },
@@ -4076,12 +4070,12 @@
      "nombre": "hoja de laurel"
     },
     {
-     "cant": 1.5,
+     "cant": 1.2,
      "ud": "l",
-     "nombre": "agua o caldo"
+     "nombre": "agua"
     },
     {
-     "cant": 4,
+     "cant": 3,
      "ud": "cda",
      "nombre": "aceite de oliva"
     },
@@ -4091,45 +4085,50 @@
    ],
    "pasos": [
     {
-     "titulo": "Dorar costillas",
-     "texto": "Sala las costillas y dóralas bien en el aceite. Resérvalas.",
-     "seg": 480
+     "titulo": "Hidratar choriceros",
+     "texto": "Quita rabo y pepitas a los choriceros y ponlos en agua caliente. Luego rasca la carne con una cuchara. Si usas carne de bote, sáltate esto.",
+     "seg": 1800
     },
     {
      "titulo": "Sofrito",
-     "texto": "En el mismo aceite, cebolla, pimiento y ajo hasta que estén blandos. Añade el chorizo para que suelte la grasa.",
-     "seg": 720
+     "texto": "En el aceite, cebolla, pimiento verde y ajo a fuego medio hasta que estén blandos, sin dorar demasiado.",
+     "seg": 600
     },
     {
-     "titulo": "Pimentón",
-     "texto": "Fuera del fuego, el pimentón y la carne de choricero. Remueve unos segundos para que no se queme.",
+     "titulo": "Chorizo",
+     "texto": "Añade el chorizo y rehoga hasta que suelte la grasa roja.",
+     "seg": 180
+    },
+    {
+     "titulo": "Pimentón y choricero",
+     "texto": "Baja el fuego, echa el pimentón y la carne de choricero y remueve unos segundos para que no se queme.",
      "seg": 20
     },
     {
-     "titulo": "Cocer la carne",
-     "texto": "Vuelve las costillas, cubre con el agua, añade el laurel y la guindilla. Hierve suave para que la costilla se ablande antes de echar la patata.",
+     "titulo": "Rehogar patatas",
+     "texto": "Chasca las patatas (corta un poco y tira para que se rompan, así sueltan almidón). Échalas y remueve para que se impregnen.",
+     "seg": 120
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Cubre justo con el agua, añade laurel, guindilla y sal. Cuece a fuego suave, moviendo la olla de vez en cuando en vez de remover.",
      "seg": 1500
     },
     {
-     "titulo": "Patatas",
-     "texto": "Chasca las patatas: corta un poco y tira para que se rompan, así sueltan almidón y espesan. Échalas con sal y cuece hasta que estén tiernas.",
-     "seg": 1200
-    },
-    {
-     "titulo": "Reposar",
-     "texto": "Aplasta un par de trozos de patata contra la olla para espesar. Rectifica la sal y deja reposar.",
+     "titulo": "Espesar y reposar",
+     "texto": "Aplasta un par de trozos de patata contra la olla para ligar el caldo. Rectifica de sal y deja reposar tapado.",
      "seg": 300
     }
    ],
    "notas": [
-    "La riojana clásica es solo con chorizo; la costilla le da más fondo.",
-    "Para cantidades grandes multiplica en la app: el tiempo es parecido, solo tarda más en romper a hervir.",
+    "Versión típica: solo chorizo. Nada de costilla ni pimiento rojo.",
+    "El caldo debe quedar caldoso pero ligado, no espeso como un puré.",
     "Al día siguiente está mejor."
    ],
    "maridaje": {
     "tipo": "Tinto",
     "vino": "Rioja joven (cosechero, maceración carbónica)",
-    "porque": "Si el plato es riojano, el vino también: es frutal y fresco y limpia la grasa del chorizo.",
+    "porque": "Si el plato es riojano, el vino también: frutal y fresco, limpia la grasa del chorizo.",
     "alt": "Garnacha joven."
    }
   },
