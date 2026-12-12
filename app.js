@@ -60,12 +60,14 @@ const fmtClock = ms => { const t = Math.max(0, Math.ceil(ms / 1000)), h = Math.f
 const GLOW = ["rgba(214,120,40,.6)","rgba(60,130,190,.55)","rgba(220,170,60,.55)","rgba(190,60,50,.55)","rgba(200,70,40,.55)","rgba(110,160,70,.5)","rgba(200,110,50,.6)"];
 const glowOf = r => GLOW[Math.max(0, DB.categorias.indexOf(r.categoria)) % GLOW.length];
 function art(r, big) {
-  const ph = `<div class="ph" style="--glow:${glowOf(r)}"><span>${esc(r.titulo.trim()[0])}</span>${big ? "<small>Foto pendiente</small>" : ""}</div>`;
+  const ph = `<div class="ph" style="--glow:${glowOf(r)}"><span>${esc(nm(r).replace(/^(el|la|los|las)\s+/i, "").trim()[0].toUpperCase())}</span>${big ? "<small>Foto pendiente</small>" : ""}</div>`;
   if (!r.foto) return ph;
-  return `${ph}<img src="${esc(r.foto)}" alt="${esc(r.titulo)}" loading="lazy" decoding="async" onload="this.previousElementSibling.remove()" onerror="this.remove()">`;
+  return `${ph}<img src="${esc(r.foto)}" alt="${esc(nm(r))}" loading="lazy" decoding="async" onload="this.previousElementSibling.remove()" onerror="this.remove()">`;
 }
 const catArt = c => { const rs = DB.recetas.filter(r => r.categoria === c); const withPhoto = rs.find(r => r.foto);
   return withPhoto ? art(withPhoto) : `<div class="ph" style="--glow:${GLOW[DB.categorias.indexOf(c) % GLOW.length]}"><span>${esc(c[0])}</span></div>`; };
+const nm = r => r.apodo || r.titulo;
+const subnm = r => r.apodo ? r.titulo : "";
 const meta = r => `${r.fija ? esc(r.unidad) : r.raciones + " " + esc(r.unidad)} · ${esc(r.tiempo)}`;
 
 /* ---------- avisos y hojas ---------- */
@@ -139,8 +141,8 @@ function renderHome() {
   const q = $("#q"), clr = $("#clr");
   const paint = () => {
     const t = norm(query.trim());
-    const list = DB.recetas.filter(r => !t || norm([r.titulo, r.descripcion, r.categoria, ...r.ingredientes.map(x => x.nombre || "")].join(" ")).includes(t))
-      .sort((a, b) => a.titulo.localeCompare(b.titulo, "es"));
+    const list = DB.recetas.filter(r => !t || norm([r.apodo || "", r.titulo, r.descripcion, r.categoria, ...r.ingredientes.map(x => x.nombre || "")].join(" ")).includes(t))
+      .sort((a, b) => nm(a).localeCompare(nm(b), "es"));
     $("#cats").hidden = !!t; clr.hidden = !t;
     $("#lt").textContent = t ? `${list.length} resultado${list.length === 1 ? "" : "s"}` : "Todas las recetas";
     $("#list").innerHTML = list.length ? list.map(rowHtml).join("") : `<li class="empty">Nada con «${esc(query)}». Prueba con un ingrediente.</li>`;
@@ -149,7 +151,7 @@ function renderHome() {
   clr.onclick = e => { e.preventDefault(); query = ""; q.value = ""; paint(); q.focus(); };
   paint();
 }
-const rowHtml = r => `<li><a class="row" href="#r-${r.id}"><div class="th">${art(r)}</div><div><b>${esc(r.titulo)}</b><small>${esc(r.categoria)} · ${esc(r.tiempo)}</small></div><span class="go">${I.chev}</span></a></li>`;
+const rowHtml = r => `<li><a class="row" href="#r-${r.id}"><div class="th">${art(r)}</div><div><b>${esc(nm(r))}</b><small>${r.apodo ? esc(r.titulo) + " · " : ""}${esc(r.tiempo)}</small></div><span class="go">${I.chev}</span></a></li>`;
 
 /* ---------- carta por capítulo (a pantalla completa) ---------- */
 function renderFeed(cat) {
@@ -162,7 +164,7 @@ function renderFeed(cat) {
     <section class="slide" id="s-${r.id}">
       <div class="art">${art(r)}</div>
       <div class="cap">
-        <h2>${esc(r.titulo)}</h2>
+        ${r.apodo ? `<div class="real">${esc(r.titulo)}</div>` : ""}<h2>${esc(nm(r))}</h2>
         <p>${esc(r.descripcion)}</p>
         <div class="meta">${meta(r)}</div>
         <div class="act"><a class="more" href="#r-${r.id}">${I.info} Ver receta</a>
@@ -202,7 +204,7 @@ function renderRecipe(r) {
   <header class="dhero"><div class="art">${art(r, true)}</div>
     <div class="dtop"><button class="circ" id="back" aria-label="Volver">${I.back}</button>
       <button class="circ line ${S.compra[r.id] ? "on" : ""}" id="addtop" aria-label="Añadir a la compra">${S.compra[r.id] ? I.check : I.plus}</button></div>
-    <div class="dcap"><a class="kick" href="#c-${slug(r.categoria)}">${esc(r.categoria)}</a><h1>${esc(r.titulo)}</h1><p>${esc(r.descripcion)}</p></div>
+    <div class="dcap"><a class="kick" href="#c-${slug(r.categoria)}">${esc(r.categoria)}</a><h1>${esc(nm(r))}</h1>${r.apodo ? `<div class="real">${esc(r.titulo)}</div>` : ""}<p>${esc(r.descripcion)}</p></div>
   </header>
   <div class="wrap"><div class="facts">
     <span class="chip">${I.clock} ${esc(r.tiempo)}</span>
@@ -218,7 +220,7 @@ function renderRecipe(r) {
     document.body.appendChild(bar);
   }
   $("#cookgo").onclick = () => openCook(r.id, 0);
-  $("#shareR").onclick = () => shareText(`${r.titulo}\n${location.href.split("#")[0]}#r-${r.id}`, r.titulo);
+  $("#shareR").onclick = () => shareText(`${nm(r)}\n${location.href.split("#")[0]}#r-${r.id}`, nm(r));
   $("#back").onclick = () => history.length > 1 ? history.back() : go("c-" + slug(r.categoria));
   const add = () => { toggleCompra(r.id); renderRecipe(r); };
   $("#addtop").onclick = add; $("#addc") && ($("#addc").onclick = add);
@@ -241,7 +243,7 @@ function renderBodega() {
   $("#view").innerHTML = `<header class="phead"><div class="wrap"><h1>La bodega</h1><p>Qué beber con cada receta, y por qué.</p></div></header>
   <div class="wrap">
     <div class="filters">${types.map(t => `<button class="pill" data-t="${esc(t)}" aria-pressed="${t === wineType}">${esc(t)}</button>`).join("")}</div>
-    <div class="wl">${list.map(r => `<a class="wcard" href="#r-${r.id}" data-r="${r.id}"><div class="th">${art(r)}</div><div><small>${esc(r.maridaje.tipo)}</small><b>${esc(r.titulo)}</b><em>${esc(r.maridaje.vino)}</em></div></a>`).join("")}</div>
+    <div class="wl">${list.map(r => `<a class="wcard" href="#r-${r.id}" data-r="${r.id}"><div class="th">${art(r)}</div><div><small>${esc(r.maridaje.tipo)}</small><b>${esc(nm(r))}</b><em>${esc(r.maridaje.vino)}</em></div></a>`).join("")}</div>
   </div>`;
   $$("[data-t]").forEach(b => b.onclick = () => { wineType = b.dataset.t; renderBodega(); });
   $$("[data-r]").forEach(a => a.addEventListener("click", () => { tabMem[a.dataset.r] = "mar"; }));
@@ -258,13 +260,13 @@ function renderDespensa() {
     const names = r.ingredientes.filter(x => x.nombre).map(x => norm(x.nombre));
     const hit = pantry.filter(p => names.some(n => n.includes(norm(p))));
     return { r, hit };
-  }).filter(o => o.hit.length).sort((a, b) => b.hit.length - a.hit.length || a.r.titulo.localeCompare(b.r.titulo, "es")) : [];
+  }).filter(o => o.hit.length).sort((a, b) => b.hit.length - a.hit.length || nm(a.r).localeCompare(nm(b.r), "es")) : [];
   $("#view").innerHTML = `<header class="phead"><div class="wrap"><h1>La despensa</h1><p>Dime qué tienes y te digo qué cocinar.</p></div></header>
   <div class="wrap">
     <label class="search" style="margin-top:18px">${I.search}<input id="pin" type="search" placeholder="Añade un ingrediente y pulsa intro" autocomplete="off" enterkeyhint="done"></label>
     ${pantry.length ? `<div class="tags">${pantry.map((p, i) => `<button class="tag2 x" data-rm="${i}">${esc(p)} ${I.x.replace('viewBox', 'width="14" height="14" viewBox')}</button>`).join("")}<button class="tag2" id="clrp">Limpiar</button></div>` : ""}
     ${pantry.length ? `<div class="sect"><h2>${scored.length ? `${scored.length} receta${scored.length > 1 ? "s" : ""}` : "Ninguna receta"}</h2><span>por coincidencias</span></div>
-      <ul class="rows">${scored.map(({ r, hit }) => `<li><a class="row" href="#r-${r.id}"><div class="th">${art(r)}</div><div><b>${esc(r.titulo)}</b><span class="hits">${hit.length} de ${pantry.length}</span><span class="match">Lleva ${hit.map(esc).join(", ")}</span></div><span class="go">${I.chev}</span></a></li>`).join("")}</ul>` : ""}
+      <ul class="rows">${scored.map(({ r, hit }) => `<li><a class="row" href="#r-${r.id}"><div class="th">${art(r)}</div><div><b>${esc(nm(r))}</b><span class="hits">${hit.length} de ${pantry.length}</span><span class="match">Lleva ${hit.map(esc).join(", ")}</span></div><span class="go">${I.chev}</span></a></li>`).join("")}</ul>` : ""}
     <div class="sect"><h2>Ingredientes del libro</h2><span>toca para filtrar</span></div>
     <div class="tags">${top.map(w => `<button class="tag2" data-w="${esc(w)}" aria-pressed="${pantry.includes(w)}">${esc(w)}</button>`).join("")}</div>
   </div>`;
@@ -286,7 +288,7 @@ function shopList() {
       const key = norm(x.nombre) + "|" + (x.ud || "");
       const it = items.get(key) || { nombre: x.nombre, ud: x.ud, cant: null, from: new Set(), key };
       if (x.cant != null) it.cant = (it.cant || 0) + x.cant * k;
-      it.from.add(r.titulo); items.set(key, it);
+      it.from.add(nm(r)); items.set(key, it);
     });
   }
   return [...items.values()];
@@ -298,7 +300,7 @@ function renderCompra() {
   const li = it => `<li><button data-k="${esc(it.key)}" aria-pressed="${done.has(it.key)}"><span class="box">${I.check}</span><span class="nm">${esc(it.nombre)}${it.from.size > 1 ? `<span class="from">${it.from.size} recetas</span>` : ""}</span><span class="q">${esc(it.cant == null ? "" : fmtAmt(it.cant, it.ud))}</span></button></li>`;
   $("#view").innerHTML = `<header class="phead"><div class="wrap"><h1>La compra</h1><p>${ids.length ? "Ajusta las raciones y tacha según lo metas en el carro." : "Añade recetas con el botón + y aquí se junta todo."}</p></div></header>
   <div class="wrap">
-    ${ids.length ? `<div class="cart">${ids.map(id => { const r = byId[id]; return `<div class="citem"><a class="th" href="#r-${id}">${art(r)}</a><div><b>${esc(r.titulo)}</b><small>${r.fija ? esc(r.unidad) : esc(r.unidad)}</small></div>
+    ${ids.length ? `<div class="cart">${ids.map(id => { const r = byId[id]; return `<div class="citem"><a class="th" href="#r-${id}">${art(r)}</a><div><b>${esc(nm(r))}</b><small>${esc(r.apodo ? r.titulo : r.unidad)}</small></div>
       ${r.fija ? `<button class="circ" data-del="${id}" aria-label="Quitar">${I.x}</button>` : `<span class="chip stepper"><button data-dn="${id}" aria-label="Menos">−</button><output>${S.compra[id]}</output><button data-up="${id}" aria-label="Más">+</button></span>`}</div>`; }).join("")}</div>
     <div class="cta"><button class="btn gold" id="copy">${I.copy} Copiar lista</button><button class="btn" id="share">${I.share} Compartir</button></div>
     <div class="shop"><div class="sect"><h2>Por comprar</h2><span>${pend.length}</span></div><ul class="ing">${pend.map(li).join("") || `<li class="empty">Todo en el carro.</li>`}</ul>
@@ -312,7 +314,7 @@ function renderCompra() {
   $$("[data-up]").forEach(b => b.onclick = () => { S.compra[b.dataset.up]++; save(); re(); });
   $$("[data-del]").forEach(b => b.onclick = () => { delete S.compra[b.dataset.del]; save(); re(); });
   if (!ids.length) return;
-  const text = () => "🛒 Lista de la compra\n" + ids.map(id => `· ${byId[id].titulo}${byId[id].fija ? "" : ` (${S.compra[id]} ${byId[id].unidad})`}`).join("\n") + "\n\n" +
+  const text = () => "🛒 Lista de la compra\n" + ids.map(id => `· ${nm(byId[id])}${byId[id].fija ? "" : ` (${S.compra[id]} ${byId[id].unidad})`}`).join("\n") + "\n\n" +
     pend.map(it => `- ${it.cant == null ? "" : fmtAmt(it.cant, it.ud) + " de "}${it.nombre}`).join("\n");
   $("#copy").onclick = async () => { try { await navigator.clipboard.writeText(text()); toast("Lista copiada"); } catch (e) { sheetText(text()); } };
   $("#share").onclick = () => shareText(text(), "Lista de la compra");
@@ -347,7 +349,7 @@ function renderCook() {
     tm = `<div class="timer ${t.done ? "done" : ""}"><div class="clock" id="clock">${t.done ? "¡Listo!" : fmtClock(t.running ? t.endAt - Date.now() : t.left)}</div>
       <div class="tb2">${t.done ? `<button class="btn gold" id="tok">Vale</button>` : `<button class="btn gold" id="tgo">${t.running ? "Pausa" : t.left < t.total ? "Seguir" : "Empezar"}</button>`}<button class="btn" id="trs">Reiniciar</button></div></div>`; }
   $("#cook").innerHTML = `<div class="ck" role="dialog" aria-modal="true" aria-label="Modo cocina">
-    <div class="ckh"><span class="t">${esc(r.titulo)}</span><button class="btn" id="cki">${I.list} Ingredientes</button><button class="circ" id="ckx" aria-label="Cerrar">${I.x}</button></div>
+    <div class="ckh"><span class="t">${esc(nm(r))}</span><button class="btn" id="cki">${I.list} Ingredientes</button><button class="circ" id="ckx" aria-label="Cerrar">${I.x}</button></div>
     <div class="prog">${r.pasos.map((_, i) => `<i class="${i <= cook.i ? "on" : ""}"></i>`).join("")}</div>
     <div class="ckb"><div class="ckn">Paso ${cook.i + 1} de ${r.pasos.length}</div><h2 class="ckt">${esc(s.titulo)}</h2><p class="ckx">${esc(s.texto)}</p>${tm}</div>
     ${run.length ? `<div class="running">${run.map(([k, t]) => { const [rid, si] = k.split(":"); return `<button data-jump="${k}" class="${t.done ? "fin" : ""}">${esc(byId[rid].pasos[+si].titulo)} · <span data-rc="${k}">${t.done ? "listo" : fmtClock(t.endAt - Date.now())}</span></button>`; }).join("")}</div>` : ""}

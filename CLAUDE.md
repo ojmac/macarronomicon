@@ -13,7 +13,8 @@ Añade un objeto al array `recetas` de `recetas.json` (JSON válido, español, t
 ```json
 {
  "id": "slug-unico",
- "titulo": "Nombre del plato",
+ "apodo": "Nombre cachondo (opcional, sale en grande)",
+ "titulo": "Nombre real del plato",
  "categoria": "Una de `categorias` (puedes añadir una nueva al array)",
  "descripcion": "Una o dos frases.",
  "raciones": 2,

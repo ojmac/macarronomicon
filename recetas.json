@@ -13,6 +13,7 @@
  "recetas": [
   {
    "id": "bullit",
+   "apodo": "El Bullit que lo cura todo",
    "titulo": "Bullit valenciano con boniato",
    "categoria": "Guisos y cuchara",
    "descripcion": "Todo a la olla desde agua fría: verduras, boniato y huevo, aliñado en el plato.",
@@ -137,6 +138,7 @@
   },
   {
    "id": "pollo-comino",
+   "apodo": "Pollo Marrakech Express",
    "titulo": "Pollo guisado al pimentón y comino",
    "categoria": "Guisos y cuchara",
    "descripcion": "Pollo tierno en caldo rojizo con zanahoria y calabacín, de estilo marroquí.",
@@ -241,6 +243,7 @@
   },
   {
    "id": "carrilleras",
+   "apodo": "Las Mofletudas",
    "titulo": "Carrilleras al vino tinto con ñora",
    "categoria": "Guisos y cuchara",
    "descripcion": "En olla exprés, melosas, con salsa de verduras, vino y ñora.",
@@ -388,6 +391,7 @@
   },
   {
    "id": "ossobuco",
+   "apodo": "Ossobuco del Padrino",
    "titulo": "Ossobuco alla milanese con risotto",
    "categoria": "Guisos y cuchara",
    "descripcion": "Ossobuco in bianco en olla exprés, gremolata de limón y anchoa, sobre risotto al azafrán.",
@@ -613,6 +617,7 @@
   },
   {
    "id": "chiretas",
+   "apodo": "Chiretas del pastor gruñón",
    "titulo": "Chiretas del Alto Aragón",
    "categoria": "Guisos y cuchara",
    "descripcion": "Tripa de cordero rellena de arroz, casquería, jamón y panceta, cocida en caldo.",
@@ -750,6 +755,7 @@
   },
   {
    "id": "lubina",
+   "apodo": "Lubina top secret",
    "titulo": "Lubina al papillote con escarola",
    "categoria": "Pescados",
    "descripcion": "Dos lubinas enteras sobre cebolla y pimiento, con escarola y refrito de ajo.",
@@ -862,6 +868,7 @@
   },
   {
    "id": "salmon",
+   "apodo": "Salmón con la miel en los labios",
    "titulo": "Salmón con miel, ajo y limón",
    "categoria": "Pescados",
    "descripcion": "A la plancha tras 2 horas de marinada sin soja, con glaseado de miel y limón.",
@@ -976,6 +983,7 @@
   },
   {
    "id": "trucha-barber",
+   "apodo": "La trucha del Médico",
    "titulo": "Trucha al estilo de Barber",
    "categoria": "Pescados",
    "descripcion": "De El Médico de Noah Gordon: trucha frita en grasa de tocino, setas, cebolleta y pan con queso.",
@@ -1065,6 +1073,7 @@
   },
   {
    "id": "pizza",
+   "apodo": "La Macarrona",
    "titulo": "Pizza fina casera",
    "categoria": "Masas y arroces",
    "descripcion": "8 pizzas de 28-30 cm con 1 kg de harina. Masa por la mañana, pizzas por la noche.",
@@ -1213,6 +1222,7 @@
   },
   {
    "id": "basmati",
+   "apodo": "Arroz que no se pega (palabrita)",
    "titulo": "Arroz basmati blanco suelto",
    "categoria": "Masas y arroces",
    "descripcion": "Guarnición neutra, sin especias ni ajo, por absorción.",
@@ -1294,6 +1304,7 @@
   },
   {
    "id": "lomo",
+   "apodo": "Lomo de la paciencia",
    "titulo": "Lomo curado casero",
    "categoria": "Curados",
    "descripcion": "En sal y azúcar, adobado con pimentón y curado envuelto en gasa, todo en la nevera.",
@@ -1408,6 +1419,7 @@
   },
   {
    "id": "tomate-frito",
+   "apodo": "Tomate sin trampa ni cartón",
    "titulo": "Tomate frito casero",
    "categoria": "Salsas y bases",
    "descripcion": "Con zanahoria, puerro y pimiento verde, sin azúcar. Espeso para que la lasaña no quede aguada. Salen unos 300 ml.",
@@ -1504,6 +1516,7 @@
   },
   {
    "id": "bechamel",
+   "apodo": "Bechamel sin grumos o te devuelvo el dinero",
    "titulo": "Bechamel para lasaña",
    "categoria": "Salsas y bases",
    "descripcion": "Cremosa, sin grumos y sin sabor a harina cruda. Para una lasaña mediana.",
@@ -1608,6 +1621,7 @@
   },
   {
    "id": "lombarda",
+   "apodo": "Lombarda de Nochebuena",
    "titulo": "Lombarda con manzana, pasas, piñones y pimentón",
    "categoria": "Verduras y guarniciones",
    "descripcion": "Braseada sin hervir, con vinagre de Jerez, ajo y pimentón. Manzana fundida dentro y salteada encima; pasas y piñones al final.",
@@ -1775,6 +1789,7 @@
   },
   {
    "id": "tres-delicias",
+   "apodo": "Tres delicias y media",
    "titulo": "Arroz tres delicias",
    "categoria": "Masas y arroces",
    "descripcion": "Arroz frito estilo restaurante chino con huevo, jamón york y gambas. Mejor con arroz del día anterior.",
@@ -1893,6 +1908,7 @@
   },
   {
    "id": "ternera-bambu",
+   "apodo": "Kung Fu Ternera",
    "titulo": "Ternera con bambú y setas",
    "categoria": "Carnes y salteados",
    "descripcion": "El clásico del chino: ternera tierna con brotes de bambú, shiitake, pimiento y cebolla, salteada al wok con salsa de ostras.",
@@ -2027,6 +2043,7 @@
   },
   {
    "id": "ternera-ostras",
+   "apodo": "Ternera Wok'n'Roll",
    "titulo": "Ternera con verduras en salsa de ostras",
    "categoria": "Carnes y salteados",
    "descripcion": "Salteado cantonés con brócoli, pimiento verde, cebolla y champiñón. Versión de casa, con aceite de oliva y harina en vez de maicena.",
@@ -2176,6 +2193,7 @@
   },
   {
    "id": "tartar-salmon",
+   "apodo": "Tartar oh là là",
    "titulo": "Tartar de salmón del chef francés",
    "categoria": "Pescados",
    "descripcion": "Salmón a cuchillo con limón, ajo, jengibre, cebolleta, chalota, cilantro y eneldo, ligado con huevos de codorniz crudos. Reposa 30 minutos.",
@@ -2279,6 +2297,7 @@
   },
   {
    "id": "salmon-ahumado",
+   "apodo": "Ahumado sin humo (magia negra)",
    "titulo": "Salmón ahumado casero",
    "categoria": "Curados",
    "descripcion": "Curado con mitad sal y mitad azúcar moreno, con sal ahumada del Mercadona para el sabor a humo. Sin ahumador.",
@@ -2369,6 +2388,7 @@
   },
   {
    "id": "gazpacho",
+   "apodo": "Gazpacho Mac-Andaluz",
    "titulo": "Gazpacho de Óscar",
    "categoria": "Fríos y entrantes",
    "descripcion": "Tomate maduro, pimiento, pepino, cebolla y un ajo, ligado con pan y emulsionado con el aceite a hilo.",
@@ -2469,6 +2489,7 @@
   },
   {
    "id": "melanzane",
+   "apodo": "Mac-lanzane alla Parmigiana",
    "titulo": "Melanzane alla parmigiana con cecina",
    "categoria": "Verduras y guarniciones",
    "descripcion": "Berenjena fina desflemada en sal y dorada, en capas con tomate frito casero, mozzarella, parmesano y una capa de cecina en medio.",
@@ -2815,6 +2836,7 @@
   },
   {
    "id": "risotto-boletus",
+   "apodo": "Risotto del bosque encantado",
    "titulo": "Risotto de boletus",
    "categoria": "Masas y arroces",
    "descripcion": "Boletus frescos dorados aparte, arroz cazo a cazo con caldo de pollo y una mantecatura de parmesano, mantequilla, perejil y un golpe de limón.",
