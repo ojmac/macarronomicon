@@ -2377,7 +2377,7 @@
     "Variante: ralladura de 1 naranja por kilo (solo la parte naranja) en la mezcla. El eneldo, mejor fresco por encima al servir.",
     "Conservación: envuelto o al vacío y a 4 °C como mucho, 5-6 días. Lo que no vayas a gastar, congélalo al vacío.",
     "Calendario tipo: descongelar la noche del día 1, curar la noche del 2, lavar y orear el 3, envolver la mañana del 4 y listo el 5. Para dos fiestas separadas, haz dos tandas.",
-  "Navidad: para tenerlo el 23 de diciembre, descongelar la noche del 19, curar la noche del 20, lavar y orear el 21, envolver la mañana del 22.",
+    "Navidad: para tenerlo el 23 de diciembre, descongelar la noche del 19, curar la noche del 20, lavar y orear el 21, envolver la mañana del 22.",
     "Si sale salado: lonchas 10 minutos en agua fría y secar. La próxima vez, 4-6 horas menos de cura."
    ],
    "maridaje": {
@@ -3304,6 +3304,127 @@
     "vino": "Blanco de Ribera del Guadiana (pardina o cayetana)",
     "porque": "Vino de la tierra, fresco y ligero para el vinagre y la verdura cruda.",
     "alt": "Cerveza bien fría o un fino."
+   }
+  },
+  {
+   "id": "filetes-parmesana",
+   "apodo": "Filetes con boina de mozzarella",
+   "titulo": "Filetes a la parmesana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Filetes rebozados de pollo y de ternera, cubiertos de tomate frito casero, mozzarella fresca y parmesano, gratinados al horno.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": "fotos/filetes-parmesana.jpg",
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "filetes finos de pechuga de pollo"
+    },
+    {
+     "cant": 4,
+     "nombre": "filetes finos de ternera"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Rebozado"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "pan rallado"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "parmesano rallado"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "perejil seco"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "ajo en polvo"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "seccion": "Cobertura"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "tomate frito casero (ver «Tomate sin trampa ni cartón»)"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "mozzarella fresca (2 bolas), en rodajas"
+    },
+    {
+     "cant": 40,
+     "ud": "g",
+     "nombre": "parmesano rallado"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "orégano seco"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar los filetes",
+     "texto": "Aplánalos con la mano o un rodillo para que queden finos e iguales. Salpimienta."
+    },
+    {
+     "titulo": "Montar el rebozado",
+     "texto": "Tres platos: harina; huevo batido; pan rallado mezclado con el parmesano, el perejil y el ajo en polvo."
+    },
+    {
+     "titulo": "Empanar",
+     "texto": "Cada filete por harina, huevo y pan rallado, apretando para que se pegue bien."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Aceite caliente, a dos dedos. Dóralos por tandas y escúrrelos en papel. La ternera, algo menos; el pollo, que quede hecho por dentro.",
+     "seg": 240
+    },
+    {
+     "titulo": "Cubrir",
+     "texto": "Enciende el horno a 200 °C. En una fuente, los filetes; encima, una cucharada generosa de tomate frito, una rodaja de mozzarella, parmesano y orégano."
+    },
+    {
+     "titulo": "Gratinar",
+     "texto": "Al horno con gratinador hasta que la mozzarella se funda y empiece a dorarse.",
+     "seg": 540
+    }
+   ],
+   "notas": [
+    "Seca bien la mozzarella fresca con papel antes de ponerla, o soltará agua en la fuente.",
+    "El tomate tiene que estar espeso; si está líquido, ablanda el rebozado.",
+    "Se pueden dejar fritos de antes y gratinar en el momento."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Chianti o un tinto joven de Mencía",
+    "porque": "Fruta y acidez para el tomate y el queso, sin tapar el rebozado.",
+    "alt": "Una cerveza lager bien fría."
    }
   }
  ]
