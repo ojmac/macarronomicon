@@ -271,10 +271,16 @@ function renderBodega() {
 const STOP = new Set("de del la el los las en con para o y a al sin un una unos unas muy mas bien parte blanca blanco picado picada picados picadas fino fina finos finas grande grandes mediana mediano medianas medianos pequena pequeno pequenas entero enteros entera trozos trozo tiras dados dado rodajas rodaja laminados laminado rallado rallada opcional cocido cocida frio fria fresco fresca frescos frescas limpia limpio limpias limpios gruesas gruesos gruesa grueso molida molido seco seca secos secas dulce para cada otra otro ver notas valen gajos juliana hojas hoja dientes diente rama pizca unas cucharadita cda cdta agua sal pimienta aceite oliva virgen extra suave normal congelados escurridos conserva lonchas pelado pelada pelados repartida usos uso mitad todo pieza moreno morena negra negro pequenos rallados ralladas trigo vera verde verdes salsa redondo polvo carne caldo jerez girasol neutro tipo media medio sueltas suelto cebolletas ajetes algodon amarilla amarillas venda cuerda cocina pala semola".split(" "));
 // Singular para juntar "tomate" y "tomates", "limón" y "limones", "nuez" y "nueces"
 const sing = n => n.length > 4 && n.endsWith("ces") ? n.slice(0, -3) + "z" : n.length > 5 && /[lnrdj]es$/.test(n) ? n.slice(0, -2) : n.length > 4 && n.endsWith("s") && !n.endsWith("us") ? n.slice(0, -1) : n;
-const tokensOf = name => name.toLowerCase().replace(/\(.*?\)/g, " ").split(/[^a-záéíóúüñ]+/).filter(w => w.length > 3 && !STOP.has(norm(w)));
+// Palabras que no son ingredientes: colores, tamaños, cortes, estados, marcas, verbos de cocina...
+const STOP2 = new Set("rojo italiano maduro piel tinto gordo gorda lamina plano plana algo alimentario ahumado ahumada caliente casero casera chorrito cuarto escurrido escurrida espina grano grasa gusto mixto mixta pastilla picante punta taco taquito agrio agria anterior barra bola bolita bote brote catalan catalana chascada corazon corteza crudo cuscurro desde enteras escamada fuerza germen grana griego hasta hebra hilo lata miga natural noche olor padano placa poco ramillete ramita rebanada recien reggiano remojo reserva riojano semicurado sodico telilla temporada trasero truco iberico serrano blanca tierno tierna largo larga corto corta mercadona gasa cana panza sultana risotto arborio carnaroli bomba york".split(" "));
+// Se quedan aunque acaben como un verbo o un participio
+const KEEP = new Set("pescado azucar ensalada mermelada granada empanada helado caviar".split(" "));
+const ALIAS = { parmigiano: "parmesano" };
+const notIng = n => !KEEP.has(n) && (/(ar|er|ir)$/.test(n) || /(ado|ada|ido|ida|ito|ita)$/.test(n));
+const tokensOf = name => name.toLowerCase().replace(/\(.*?\)/g, " ").split(/[^a-záéíóúüñ]+/).filter(w => { const n = norm(w), k = sing(n); return w.length > 3 && !STOP.has(n) && !STOP.has(k) && !STOP2.has(k) && !notIng(k); });
 function renderDespensa() {
   const count = {}, label = {};
-  DB.recetas.forEach(r => new Set(r.ingredientes.flatMap(x => x.nombre ? tokensOf(x.nombre) : []).map(w => { const n = sing(norm(w)); if (!label[n] || w.length < label[n].length) label[n] = w; return n; })).forEach(n => count[n] = (count[n] || 0) + 1));
+  DB.recetas.forEach(r => new Set(r.ingredientes.flatMap(x => x.nombre ? tokensOf(x.nombre) : []).map(w => { const n = ALIAS[sing(norm(w))] || sing(norm(w)); if (!label[n] || w.length < label[n].length) label[n] = w; return n; })).forEach(n => count[n] = (count[n] || 0) + 1));
   const top = Object.entries(count).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 48).map(([n]) => label[n]).sort((a, b) => a.localeCompare(b, "es"));
   const scored = pantry.length ? DB.recetas.map(r => {
     const names = r.ingredientes.filter(x => x.nombre).map(x => norm(x.nombre));
