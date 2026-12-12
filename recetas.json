@@ -4598,10 +4598,10 @@
    "apodo": "El bacalao con socios",
    "titulo": "Bacalao al Club Ranero",
    "categoria": "Pescados",
-   "descripcion": "Bacalao al pil-pil con una fritada de pimientos, cebolla y tomate mezclada con la salsa. Receta del Club Ranero de Bilbao. Versión base, pendiente de ajustar a la de Óscar.",
+   "descripcion": "Bacalao al pil-pil con pimientos rojos y verdes fritos y una salsa de la mitad de esos pimientos batidos con zanahoria y cebolla fritas. Se hace por fases y se puede montar en capas.",
    "raciones": 4,
    "unidad": "raciones",
-   "tiempo": "1 h 15 min + desalado",
+   "tiempo": "1 h + desalado",
    "foto": null,
    "ingredientes": [
     {
@@ -4609,7 +4609,7 @@
     },
     {
      "cant": 4,
-     "nombre": "lomos de bacalao desalado con piel"
+     "nombre": "lomos de bacalao desalado con piel (unos 200 g cada uno)"
     },
     {
      "cant": 300,
@@ -4625,56 +4625,60 @@
      "nombre": "guindilla"
     },
     {
-     "seccion": "Fritada"
+     "seccion": "Pimientos y salsa"
     },
     {
      "cant": 2,
-     "nombre": "cebollas en juliana"
-    },
-    {
-     "cant": 1,
-     "nombre": "pimiento rojo en tiras"
+     "nombre": "pimientos rojos en tiras"
     },
     {
      "cant": 2,
      "nombre": "pimientos verdes italianos en tiras"
     },
     {
-     "cant": 3,
-     "nombre": "tomates maduros pelados y picados"
+     "cant": 1,
+     "nombre": "zanahoria en rodajas"
     },
     {
-     "cant": 2,
-     "ud": "cda",
-     "nombre": "carne de pimiento choricero"
+     "cant": 1,
+     "nombre": "cebolla en juliana"
     },
     {
-     "cant": 2,
-     "nombre": "dientes de ajo"
+     "nombre": "aceite de oliva para freír"
     },
     {
-     "nombre": "sal y una pizca de azúcar"
+     "nombre": "sal"
     }
    ],
    "pasos": [
     {
-     "titulo": "Fritada",
-     "texto": "Pocha despacio la cebolla, los pimientos y el ajo en aceite. Añade el tomate y el choricero y deja que se confite hasta que esté meloso. Si quieres, pásala por el pasapurés.",
-     "seg": 2400
+     "titulo": "Freír los pimientos",
+     "texto": "Fríe los pimientos rojos y verdes a fuego medio-bajo hasta que estén tiernos y algo dorados. Sala y resérvalos.",
+     "seg": 1200
     },
     {
-     "titulo": "Pil-pil",
-     "texto": "Haz el bacalao al pil-pil: confitado en aceite templado y ligado con su gelatina.",
+     "titulo": "Zanahoria y cebolla",
+     "texto": "En el mismo aceite, fríe la zanahoria y la cebolla hasta que estén blandas.",
      "seg": 900
     },
     {
-     "titulo": "Mezclar",
-     "texto": "Incorpora la fritada al pil-pil, meneando, hasta que la salsa quede anaranjada y ligada. Mete el bacalao y dale un par de minutos a fuego mínimo.",
-     "seg": 180
+     "titulo": "Batir la salsa",
+     "texto": "Bate la mitad de los pimientos con la zanahoria y la cebolla hasta que quede una salsa fina. Si está espesa, aclárala con un poco de agua o del aceite. Prueba de sal. La otra mitad de los pimientos se queda entera."
+    },
+    {
+     "titulo": "Pil-pil",
+     "texto": "Dora ajos y guindilla en el aceite a fuego suave y sácalos. Confita el bacalao en el aceite templado, con la piel arriba, dándole la vuelta a mitad. Sácalo y liga el aceite con la gelatina meneando hasta que espese.",
+     "seg": 900
+    },
+    {
+     "titulo": "Montar",
+     "texto": "En capas: la salsa de pimientos de base, el bacalao con su pil-pil encima y los pimientos fritos coronando, con los ajos y la guindilla. O todo junto en la cazuela, un par de minutos a fuego mínimo meneando.",
+     "seg": 120
     }
    ],
    "notas": [
-    "Proporción orientativa: una parte de fritada por cada dos de pil-pil."
+    "Todo se puede dejar hecho por fases: pimientos y salsa antes, y el pil-pil al final.",
+    "Si el pil-pil no liga, el aceite está demasiado caliente: déjalo templar y sigue meneando."
    ],
    "maridaje": {
     "tipo": "Blanco",
