@@ -1,4 +1,4 @@
-/* Macarronomicón — el libro secreto de recetas. Sin dependencias. Datos en recetas.json */
+/* Macarronomicón — El libro secreto de las Mac-recetas. Sin dependencias. Datos en recetas.json */
 {
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -121,7 +121,7 @@ function renderHome() {
   $("#view").innerHTML = `
   <header class="hero"><div class="wrap">
     <h1 class="brand">Macarronomicón</h1>
-    <p class="tag">El libro secreto de recetas</p>
+    <p class="tag">El libro secreto de las Mac-recetas</p>
     <label class="search">${I.search}<input id="q" type="search" placeholder="Buscar receta o ingrediente" value="${esc(query)}" autocomplete="off" enterkeyhint="search"><button class="clr" id="clr" aria-label="Borrar búsqueda" ${query ? "" : "hidden"}>${I.x}</button></label>
   </div></header>
   <div class="wrap">

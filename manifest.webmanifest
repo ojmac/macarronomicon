@@ -1,7 +1,7 @@
 {
   "name": "Macarronomicón",
   "short_name": "Macarronomicón",
-  "description": "El libro secreto de recetas",
+  "description": "El libro secreto de las Mac-recetas",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

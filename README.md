@@ -1,6 +1,6 @@
 # Macarronomicón
 
-El libro secreto de recetas de Óscar Macarrón.
+El libro secreto de las Mac-recetas de Óscar Macarrón.
 
 👉 **https://ojmac.github.io/macarronomicon/**
 
