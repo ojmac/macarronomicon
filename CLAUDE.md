@@ -40,6 +40,7 @@ Añade un objeto al array `recetas` de `recetas.json` (JSON válido, español, t
 
 ## Fotos
 Cuando Óscar mande una foto de un plato: guárdala como `fotos/<id>.jpg` (JPEG, lado largo 1600 px, calidad ~82, sin EXIF/GPS) y pon `"foto": "fotos/<id>.jpg"` en su receta.
+- Óscar suele mandar varias fotos del mismo plato: elige tú la mejor (comparando también con la que ya tenga la receta) y deja solo esa. No preguntes.
 
 ## Cambios de código
 - Si tocas `index.html`, `app.css`, `app.js` o `sw.js`, sube `VERSION` en `sw.js` (mcn-v2, mcn-v3…) para que el iPhone coja la versión nueva. Avisa a Óscar de que puede tener que cerrar y abrir la app.
