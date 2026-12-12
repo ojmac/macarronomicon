@@ -4132,6 +4132,161 @@
     "porque": "Si el plato es riojano, el vino también: es frutal y fresco y limpia la grasa del chorizo.",
     "alt": "Garnacha joven."
    }
+  },
+  {
+   "id": "cocido",
+   "apodo": "Cocido de tres vuelcos y siesta obligada",
+   "titulo": "Cocido con pelotas",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Versión básica, pendiente de afinar. Garbanzos, carnes, verduras, repollo con patata y pelotas, todo servido por vuelcos.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "3 h 30 min",
+   "foto": "fotos/cocido.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Olla"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "garbanzos, en remojo desde la noche anterior"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "gallina o 2 cuartos traseros de pollo"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "morcillo o falda de ternera"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "tocino"
+    },
+    {
+     "cant": 1,
+     "nombre": "punta de jamón"
+    },
+    {
+     "cant": 2,
+     "nombre": "huesos de caña (con tuétano)"
+    },
+    {
+     "cant": 1,
+     "nombre": "hueso de jamón o de espinazo"
+    },
+    {
+     "cant": 2,
+     "nombre": "chorizos"
+    },
+    {
+     "cant": 1,
+     "nombre": "morcilla"
+    },
+    {
+     "seccion": "Verduras"
+    },
+    {
+     "cant": 3,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 2,
+     "nombre": "nabos"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "judías verdes planas"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 1,
+     "nombre": "repollo"
+    },
+    {
+     "cant": 6,
+     "nombre": "patatas medianas"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "seccion": "Pelotas"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "carne picada de cerdo"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "pan rallado o miga de pan"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "nombre": "perejil picado, sal y un poco de caldo del cocido"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Carnes",
+     "texto": "Carnes, tocino, jamón y huesos en agua fría. Al hervir, espuma bien.",
+     "seg": 900
+    },
+    {
+     "titulo": "Garbanzos",
+     "texto": "Echa los garbanzos con el agua ya hirviendo, dentro de una malla si quieres. Fuego suave y sin cortar el hervor; si hace falta agua, que sea caliente.",
+     "seg": 5400
+    },
+    {
+     "titulo": "Pelotas",
+     "texto": "Mezcla carne, pan, huevo, ajo, perejil y sal, con caldo hasta que se puedan formar bolas firmes. Échalas a la olla junto con las verduras de caldo.",
+     "seg": 2400
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "Zanahoria, nabo, puerro y judías verdes a la olla hasta que estén tiernas. Aparte, cuece el chorizo y la morcilla para que no tiñan el caldo."
+    },
+    {
+     "titulo": "Repollo y patata",
+     "texto": "Cuece el repollo y las patatas en agua con sal o con caldo. Escurre y rehógalos con ajo frito y pimentón.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Vuelcos",
+     "texto": "Sopa con fideos en el caldo colado, luego garbanzos con verduras, y por último las carnes y las pelotas."
+    }
+   ],
+   "notas": [
+    "Versión básica: pendiente de ajustar con la receta de casa."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven o roble de Madrid o Jumilla",
+    "porque": "Plato de mucha grasa y sabor: pide un tinto franco con fruta y frescura.",
+    "alt": "Clarete."
+   }
   }
  ]
 }
