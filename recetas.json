@@ -2612,7 +2612,7 @@
    "raciones": 4,
    "unidad": "raciones",
    "tiempo": "1 h",
-   "foto": null,
+   "foto": "fotos/truchas-rosa-mary.jpg",
    "ingredientes": [
     {
      "cant": 4,
