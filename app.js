@@ -251,14 +251,16 @@ function renderBodega() {
 
 /* ---------- Despensa ---------- */
 const STOP = new Set("de del la el los las en con para o y a al sin un una unos unas muy mas bien parte blanca blanco picado picada picados picadas fino fina finos finas grande grandes mediana mediano medianas medianos pequena pequeno pequenas entero enteros entera trozos trozo tiras dados dado rodajas rodaja laminados laminado rallado rallada opcional cocido cocida frio fria fresco fresca frescos frescas limpia limpio limpias limpios gruesas gruesos gruesa grueso molida molido seco seca secos secas dulce para cada otra otro ver notas valen gajos juliana hojas hoja dientes diente rama pizca unas cucharadita cda cdta agua sal pimienta aceite oliva virgen extra suave normal congelados escurridos conserva lonchas pelado pelada pelados repartida usos uso mitad todo pieza moreno morena negra negro pequenos rallados ralladas trigo vera verde verdes salsa redondo polvo carne caldo jerez girasol neutro tipo media medio sueltas suelto cebolletas ajetes algodon amarilla amarillas venda cuerda cocina pala semola".split(" "));
+// Singular para juntar "tomate" y "tomates", "limón" y "limones", "nuez" y "nueces"
+const sing = n => n.length > 4 && n.endsWith("ces") ? n.slice(0, -3) + "z" : n.length > 5 && /[lnrdj]es$/.test(n) ? n.slice(0, -2) : n.length > 4 && n.endsWith("s") && !n.endsWith("us") ? n.slice(0, -1) : n;
 const tokensOf = name => name.toLowerCase().replace(/\(.*?\)/g, " ").split(/[^a-záéíóúüñ]+/).filter(w => w.length > 3 && !STOP.has(norm(w)));
 function renderDespensa() {
   const count = {}, label = {};
-  DB.recetas.forEach(r => new Set(r.ingredientes.flatMap(x => x.nombre ? tokensOf(x.nombre) : []).map(w => { const n = norm(w); label[n] ||= w; return n; })).forEach(n => count[n] = (count[n] || 0) + 1));
+  DB.recetas.forEach(r => new Set(r.ingredientes.flatMap(x => x.nombre ? tokensOf(x.nombre) : []).map(w => { const n = sing(norm(w)); if (!label[n] || w.length < label[n].length) label[n] = w; return n; })).forEach(n => count[n] = (count[n] || 0) + 1));
   const top = Object.entries(count).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 48).map(([n]) => label[n]).sort((a, b) => a.localeCompare(b, "es"));
   const scored = pantry.length ? DB.recetas.map(r => {
     const names = r.ingredientes.filter(x => x.nombre).map(x => norm(x.nombre));
-    const hit = pantry.filter(p => names.some(n => n.includes(norm(p))));
+    const hit = pantry.filter(p => { const q = norm(p), k = sing(q); return names.some(n => n.includes(q) || n.includes(k)); });
     return { r, hit };
   }).filter(o => o.hit.length).sort((a, b) => b.hit.length - a.hit.length || nm(a.r).localeCompare(nm(b.r), "es")) : [];
   $("#view").innerHTML = `<header class="phead"><div class="wrap"><h1>La despensa</h1><p>Dime qué tienes y te digo qué cocinar.</p></div></header>
