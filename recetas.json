@@ -1080,7 +1080,7 @@
    "raciones": 8,
    "unidad": "pizzas",
    "tiempo": "10 h",
-   "foto": null,
+   "foto": "fotos/pizza.jpg",
    "ingredientes": [
     {
      "seccion": "Masa"
