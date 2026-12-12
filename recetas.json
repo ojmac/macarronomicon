@@ -3124,6 +3124,87 @@
     "porque": "Fresco y con fruta, aguanta la carne y no se pelea con el arroz; es de la tierra de la paella.",
     "alt": "Tinto joven valenciano o cerveza bien fría."
    }
+  },
+  {
+   "id": "bacalao-miel",
+   "apodo": "Le Bacalao de Monsieur Miel",
+   "titulo": "Bacalao con salsa de nata y miel y puerro crujiente",
+   "categoria": "Pescados",
+   "descripcion": "Del chef francés: bacalao desalado confitado en aceite suave, con reducción de nata y miel y virutas de puerro frito por encima.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "lomos de bacalao desalado congelado (unos 200 g cada uno), descongelados"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva (para confitar)"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro, en tiras finas"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "aceite para freír el puerro"
+    },
+    {
+     "seccion": "Salsa"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "nata para cocinar"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "miel"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Descongelar",
+     "texto": "La noche antes, el bacalao a la nevera. Sécalo bien con papel antes de cocinarlo.",
+     "seg": 43200
+    },
+    {
+     "titulo": "Salsa de nata y miel",
+     "texto": "En un cazo, la nata con la miel a fuego suave, removiendo, hasta que reduzca a la mitad y quede espesa y brillante.",
+     "seg": 600
+    },
+    {
+     "titulo": "Puerro crujiente",
+     "texto": "Fríe las tiras de puerro en aceite caliente hasta que queden marrones y crujientes, sin quemarse. Escúrrelas en papel.",
+     "seg": 240
+    },
+    {
+     "titulo": "Confitar el bacalao",
+     "texto": "Aceite poco caliente (que no burbujee, unos 60-70 °C). Mete el bacalao con la piel hacia arriba y déjalo hasta que empiece a abrirse en lascas.",
+     "seg": 540
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Bacalao escurrido en el plato, la salsa de miel por encima y las virutas de puerro coronando. Listo."
+    }
+   ],
+   "notas": [
+    "El puerro se ablanda con la humedad: ponlo justo al servir.",
+    "Si la salsa espesa de más al enfriarse, un chorrito de nata y unos segundos al fuego.",
+    "El aceite del confitado, colado, vale para otro pescado o para un pil-pil."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello con barrica o un Chardonnay de Borgoña",
+    "porque": "Cuerpo y untuosidad para la nata, con frescura para que la miel no empalague.",
+    "alt": "Riesling semiseco."
+   }
   }
  ]
 }
