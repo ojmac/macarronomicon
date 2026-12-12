@@ -2,6 +2,7 @@
  "version": 1,
  "categorias": [
   "Guisos y cuchara",
+  "Fríos y entrantes",
   "Pescados",
   "Masas y arroces",
   "Curados",
@@ -2364,6 +2365,106 @@
     "vino": "Cava brut nature o champán",
     "porque": "La burbuja y la acidez limpian la grasa y el humo; el clásico de Navidad.",
     "alt": "Fino o manzanilla muy fríos, o un Riesling seco."
+   }
+  },
+  {
+   "id": "gazpacho",
+   "titulo": "Gazpacho de Óscar",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Tomate maduro, pimiento, pepino, cebolla y un ajo, ligado con pan y emulsionado con el aceite a hilo.",
+   "raciones": 6,
+   "unidad": "vasos",
+   "tiempo": "15 min + frío",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "tomates maduros"
+    },
+    {
+     "cant": 0.25,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cuscurro de pan, remojado en agua"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento verde"
+    },
+    {
+     "nombre": "un trozo de pimiento rojo (opcional)"
+    },
+    {
+     "cant": 1,
+     "nombre": "rodaja de pepino de 1,5 cm"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "sal (rasa)"
+    },
+    {
+     "cant": 3.5,
+     "ud": "cda",
+     "nombre": "vinagre (3-4, al gusto)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 550,
+     "ud": "ml",
+     "nombre": "agua fría (al gusto)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Remojar el pan",
+     "texto": "Pon el cuscurro en agua para que se ablande.",
+     "seg": 300
+    },
+    {
+     "titulo": "Trocear",
+     "texto": "Trocea los tomates, la cebolla, los pimientos y el pepino. Pela el ajo."
+    },
+    {
+     "titulo": "Triturar",
+     "texto": "Al vaso de la batidora: verduras, ajo, pan escurrido, sal y vinagre. Bate bien hasta que quede muy fino.",
+     "seg": 120
+    },
+    {
+     "titulo": "Emulsionar con el aceite",
+     "texto": "Sin dejar de batir, echa el aceite a hilo. Así liga y queda cremoso y de color anaranjado."
+    },
+    {
+     "titulo": "Ajustar con agua",
+     "texto": "Añade el agua poco a poco hasta la textura que te guste (suele ir medio litro largo). Prueba y ajusta sal y vinagre."
+    },
+    {
+     "titulo": "Enfriar",
+     "texto": "A la nevera hasta que esté bien frío.",
+     "seg": 7200
+    }
+   ],
+   "notas": [
+    "Si lo quieres más fino, pásalo por el colador o el chino.",
+    "Se mantiene 2-3 días en la nevera. Remueve antes de servir.",
+    "Para servir: picadillo de pepino, pimiento y pan frito por encima, o unos hielos si hay prisa."
+   ],
+   "maridaje": {
+    "tipo": "Generoso",
+    "vino": "Fino o manzanilla muy fríos",
+    "porque": "La sal y la punta salina del generoso van de lujo con el tomate y el vinagre.",
+    "alt": "Un Verdejo joven, o cerveza bien fría."
    }
   }
  ]
