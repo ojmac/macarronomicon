@@ -3888,6 +3888,140 @@
     "porque": "Tiene taninos suaves para la ternera y notas terrosas que casan con las setas.",
     "alt": "Tempranillo joven."
    }
+  },
+  {
+   "id": "paella-marisco",
+   "apodo": "La paella que se trajo el mar al patio",
+   "titulo": "Paella de marisco",
+   "categoria": "Masas y arroces",
+   "descripcion": "Paella grande al paellero con gambas, mejillones, almejas, rape, guisantes y tiras de pimiento rojo, con un toque de pimentón picante.",
+   "raciones": 10,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": "fotos/paella-marisco.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Arroz y sofrito"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "arroz bomba o redondo"
+    },
+    {
+     "cant": 3,
+     "ud": "l",
+     "nombre": "fumet de pescado (aprox. 3 veces el arroz)"
+    },
+    {
+     "cant": 2,
+     "nombre": "pimientos rojos en tiras"
+    },
+    {
+     "cant": 3,
+     "nombre": "tomates maduros rallados"
+    },
+    {
+     "cant": 6,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "guisantes"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimentón picante"
+    },
+    {
+     "nombre": "azafrán o colorante alimentario"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "seccion": "Marisco"
+    },
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "gambas o langostinos"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "mejillones limpios"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "almejas o chirlas, purgadas"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "rape o sepia en tacos"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Mejillones",
+     "texto": "Ábrelos al vapor con un poco de agua, guarda el caldo colado para el fumet y quita media concha.",
+     "seg": 240
+    },
+    {
+     "titulo": "Marcar",
+     "texto": "Aceite en la paella. Marca las gambas vuelta y vuelta y resérvalas. Fríe las tiras de pimiento hasta que se tuesten y resérvalas.",
+     "seg": 300
+    },
+    {
+     "titulo": "Rape",
+     "texto": "Dora un poco el rape o la sepia en el mismo aceite.",
+     "seg": 180
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "Ajo, luego tomate rallado hasta que esté oscuro y sin agua. Fuera del fuego fuerte, los pimentones para que no se quemen.",
+     "seg": 600
+    },
+    {
+     "titulo": "Arroz",
+     "texto": "Echa el arroz y nácaralo un minuto en el sofrito. Añade el fumet caliente, el azafrán, los guisantes y la sal. Reparte bien y ya no lo toques.",
+     "seg": 60
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Fuego fuerte 10 min, luego medio. A mitad de cocción coloca las almejas, los mejillones, las gambas y el pimiento por encima.",
+     "seg": 1080
+    },
+    {
+     "titulo": "Socarrat y reposo",
+     "texto": "Si quieres socarrat, sube el fuego al final hasta que cruja. Apaga, tapa con un paño y deja reposar.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Para un paellero de 60 cm. Para menos gente, calcula unos 100 g de arroz por persona.",
+    "Las cabezas de las gambas, aplastadas en el sofrito o en el fumet, le dan mucho sabor."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño o un blanco de Valencia (merseguera)",
+    "porque": "Su frescura y su punto salino van bien con el marisco y la grasa del arroz.",
+    "alt": "Cava brut nature."
+   }
   }
  ]
 }
