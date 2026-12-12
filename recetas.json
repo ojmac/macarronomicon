@@ -3625,6 +3625,149 @@
     "porque": "Fruta y acidez para el tomate y la carne, sin taninos que peleen.",
     "alt": "Cerveza lager bien fría."
    }
+  },
+  {
+   "id": "lasana-berenjena",
+   "apodo": "Lasaña con berenjena infiltrada",
+   "titulo": "Lasaña de carne al comino con capas de berenjena",
+   "categoria": "Masas y arroces",
+   "descripcion": "La boloñesa de huerta con un toque de comino, alternando placas de pasta y láminas de berenjena, bechamel y gratinado en cazuela de barro.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h 45 min",
+   "foto": "fotos/lasana-berenjena.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Relleno"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada mixta"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "panceta en dados"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en dados"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro en tiras"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde italiano picado"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "tomate triturado"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "comino molido"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "orégano, sal y pimienta"
+    },
+    {
+     "seccion": "Capas"
+    },
+    {
+     "cant": 2,
+     "nombre": "berenjenas en láminas de 0,5 cm"
+    },
+    {
+     "cant": 9,
+     "nombre": "placas de lasaña (precocidas o de horno directo)"
+    },
+    {
+     "seccion": "Bechamel y gratinado"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 750,
+     "ud": "ml",
+     "nombre": "leche"
+    },
+    {
+     "nombre": "nuez moscada, sal"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "queso rallado para gratinar (mozzarella, emmental o parmesano)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Berenjena",
+     "texto": "Sala las láminas 15 min para que suelten agua, sécalas y márcalas a la plancha o al horno con un hilo de aceite hasta que estén tiernas.",
+     "seg": 900
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Haz la boloñesa de huerta: panceta, sofrito de verduras, carne y tomate. Añade el comino con la carne para que se tueste un poco. Fuego bajo hasta que espese.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Bechamel",
+     "texto": "Mantequilla y harina 2 min, leche poco a poco sin dejar de remover hasta que napé. Sal y nuez moscada.",
+     "seg": 600
+    },
+    {
+     "titulo": "Montar",
+     "texto": "En la cazuela: fondo de bechamel, placas, carne, berenjena, bechamel. Repite y termina con placas, bechamel generosa y el queso."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Horno a 190 °C hasta que burbujee y se dore. Si quieres más tostado, 2-3 min de gratinador al final.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Déjala reposar antes de cortar para que las capas no se desmonten.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Si la salsa es del día anterior, mejor: corta más limpio.",
+    "Para versión sin pasta, sustituye todas las placas por berenjena.",
+    "Ver también: Salsa de carne con verduras y Bechamel para lasaña."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto con algo de crianza: Ribera del Duero roble o Montepulciano d'Abruzzo",
+    "porque": "Tiene cuerpo para la carne y la bechamel, y la fruta le va bien al comino y a la berenjena.",
+    "alt": "Garnacha joven."
+   }
   }
  ]
 }
