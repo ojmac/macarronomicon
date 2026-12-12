@@ -2472,42 +2472,41 @@
    "titulo": "Melanzane alla parmigiana con cecina",
    "categoria": "Verduras y guarniciones",
    "descripcion": "Berenjena fina desflemada en sal y dorada, en capas con tomate frito casero, mozzarella, parmesano y una capa de cecina en medio.",
-   "raciones": 4,
+   "raciones": 6,
    "unidad": "raciones",
    "tiempo": "3 h (2 h de sal)",
    "foto": null,
    "ingredientes": [
     {
-     "cant": 3,
-     "nombre": "berenjenas grandes (unos 1,2 kg)"
+     "cant": 4,
+     "nombre": "berenjenas grandes (unos 1,6 kg)"
     },
     {
-     "cant": 150,
+     "cant": 200,
      "ud": "g",
      "nombre": "sal gorda para desflemar"
     },
     {
-     "cant": 6,
+     "cant": 8,
      "ud": "cda",
      "nombre": "aceite de oliva para dorar"
     },
     {
-     "cant": 600,
+     "cant": 800,
      "ud": "ml",
-     "nombre": "tomate frito casero (el del recetario, receta doble)"
+     "nombre": "tomate frito casero (el del recetario, receta triple)"
     },
     {
-     "cant": 250,
-     "ud": "g",
-     "nombre": "mozzarella (2 bolas), escurrida y en lonchas"
+     "cant": 4,
+     "nombre": "bolas de mozzarella (una por berenjena), escurridas y en lonchas"
     },
     {
-     "cant": 80,
+     "cant": 100,
      "ud": "g",
      "nombre": "parmesano rallado"
     },
     {
-     "cant": 80,
+     "cant": 100,
      "ud": "g",
      "nombre": "cecina en lonchas finas"
     },
@@ -2515,11 +2514,11 @@
      "seccion": "Si las rebozas (opcional)"
     },
     {
-     "cant": 2,
+     "cant": 3,
      "nombre": "huevos"
     },
     {
-     "cant": 60,
+     "cant": 80,
      "ud": "g",
      "nombre": "harina"
     }
@@ -2562,7 +2561,7 @@
     {
      "titulo": "Hornear",
      "texto": "Hasta que burbujee por los bordes y el queso se dore. Si se dora antes de tiempo, tápala con papel de aluminio.",
-     "seg": 2100
+     "seg": 2400
     },
     {
      "titulo": "Reposar",
@@ -2573,7 +2572,7 @@
    "notas": [
     "Ojo con la sal: la berenjena ya ha estado en sal y la cecina es salada. No sales las capas.",
     "Escurre bien la mozzarella para que no suelte agua y quede aguada.",
-    "Cantidades de quesos, cecina y el tiempo de horno, orientativos para una fuente mediana: ajusta a tu gusto.",
+    "Regla de la casa: una bola de mozzarella por berenjena. Parmesano, cecina y tiempo de horno, orientativos para una fuente grande.",
     "Al día siguiente está incluso mejor: recalienta al horno tapada."
    ],
    "maridaje": {
