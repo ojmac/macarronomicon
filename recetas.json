@@ -4288,6 +4288,248 @@
     "porque": "Plato de mucha grasa y sabor: pide un tinto franco con fruta y frescura.",
     "alt": "Clarete."
    }
+  },
+  {
+   "id": "sarmale",
+   "apodo": "Los tamales rumanos",
+   "titulo": "Sarmale (rollitos rumanos de col rellenos)",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Hojas de col rellenas de cerdo, arroz y cebolla, guisadas despacio sobre una cama de col con tomate, eneldo y laurel. Plato de fiesta en Rumanía.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "3 h 30 min",
+   "foto": "fotos/sarmale.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Col"
+    },
+    {
+     "cant": 1,
+     "nombre": "repollo grande (o col agria fermentada, si la encuentras)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vinagre de vino (solo si usas col fresca)"
+    },
+    {
+     "seccion": "Relleno"
+    },
+    {
+     "cant": 700,
+     "ud": "g",
+     "nombre": "carne picada de cerdo (o mitad cerdo, mitad ternera)"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "panceta ahumada picada"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "arroz redondo"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas picadas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "tomate frito"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "nombre": "eneldo y perejil picados, tomillo, sal y pimienta"
+    },
+    {
+     "seccion": "Guiso"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "tomate triturado"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "panceta ahumada o costilla ahumada en trozos"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "granos de pimienta"
+    },
+    {
+     "nombre": "eneldo (ramitas o semillas)"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "agua o caldo hasta cubrir"
+    },
+    {
+     "seccion": "Para servir"
+    },
+    {
+     "nombre": "nata agria o yogur griego, y polenta (mămăligă) o pan"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar la col",
+     "texto": "Quita el troncho y escalda el repollo entero en agua con sal y el vinagre. Ve sacando las hojas según se ablanden. Recórtales el nervio grueso. Con col agria, solo desala las hojas en agua.",
+     "seg": 300
+    },
+    {
+     "titulo": "Relleno",
+     "texto": "Pocha la cebolla en aceite. Añade el arroz lavado, el tomate frito y el pimentón un minuto y deja templar. Mezcla con la carne, la panceta, las hierbas, sal y pimienta.",
+     "seg": 600
+    },
+    {
+     "titulo": "Enrollar",
+     "texto": "Una cucharada de relleno en la base de cada hoja: dobla los lados y enrolla apretado. Que no quede muy lleno, porque el arroz crece."
+    },
+    {
+     "titulo": "Montar la olla",
+     "texto": "Fondo de col picada con laurel, pimienta, eneldo y la panceta. Encima, los rollos apretados en capas, con col picada entre capa y capa. Cubre con el tomate triturado y agua o caldo."
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Tapado, a fuego muy bajo o en el horno a 160 °C, hasta que la col esté melosa y el arroz hecho. Rellena de líquido si baja de los rollos.",
+     "seg": 9000
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Déjalos reposar en su caldo. Sírvelos con nata agria y polenta.",
+     "seg": 900
+    }
+   ],
+   "notas": [
+    "Al día siguiente están mejor: los rumanos los hacen en cantidad y los recalientan.",
+    "En olla exprés, unos 40 min.",
+    "La col agria es la clásica; con col fresca y vinagre se acerca bastante."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Fetească neagră rumana, o un tinto joven de mencía",
+    "porque": "Fruta roja y buena acidez para el ahumado y la col agria.",
+    "alt": "Cerveza lager fría, como se toma allí."
+   }
+  },
+  {
+   "id": "mici",
+   "apodo": "Los Michi",
+   "titulo": "Mici o mititei (salchichas rumanas a la brasa)",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Rollitos de carne picada sin tripa, con ajo, tomillo y bicarbonato, que quedan esponjosos y jugosos. Se hacen a la brasa y van con mostaza y cerveza.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "30 min + reposo de una noche",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada de ternera con algo de grasa"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "carne picada de cordero o de cerdo"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo machacados"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "bicarbonato sódico"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "caldo de carne frío (o agua con gas)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "tomillo o ajedrea seca"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "cilantro molido"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "nombre": "aceite para untar"
+    },
+    {
+     "seccion": "Para servir"
+    },
+    {
+     "nombre": "mostaza, pan, patatas fritas y pepinillos"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Amasar",
+     "texto": "Mezcla las carnes con el ajo, las especias y la sal. Disuelve el bicarbonato en el caldo y échalo poco a poco mientras amasas con la mano hasta que quede una pasta pegajosa y fina.",
+     "seg": 600
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Tapa la masa y déjala toda la noche en la nevera: el bicarbonato hace su efecto y los sabores se asientan."
+    },
+    {
+     "titulo": "Formar",
+     "texto": "Con las manos mojadas, haz cilindros de 8-10 cm, del grosor de dos dedos. Úntalos con aceite."
+    },
+    {
+     "titulo": "A la brasa",
+     "texto": "Brasa o plancha fuerte, girándolos por los cuatro lados, unos 90 s por lado. Píntalos con caldo y aceite mientras se hacen. Tienen que quedar jugosos por dentro.",
+     "seg": 360
+    }
+   ],
+   "notas": [
+    "Que la carne tenga grasa (un 20 % o más): si es magra, quedan secos.",
+    "El comino y la alcaravea no son de los mici clásicos.",
+    "Si no tienes toda la noche, por lo menos 2 h de reposo."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Lager rubia bien fría",
+    "porque": "En Rumanía los mici van siempre con cerveza y mostaza.",
+    "alt": "Tinto joven y ligero."
+   }
   }
  ]
 }
