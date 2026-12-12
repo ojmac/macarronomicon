@@ -2466,6 +2466,122 @@
     "porque": "La sal y la punta salina del generoso van de lujo con el tomate y el vinagre.",
     "alt": "Un Verdejo joven, o cerveza bien fría."
    }
+  },
+  {
+   "id": "melanzane",
+   "titulo": "Melanzane alla parmigiana con cecina",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Berenjena fina desflemada en sal y dorada, en capas con tomate frito casero, mozzarella, parmesano y una capa de cecina en medio.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "3 h (2 h de sal)",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 3,
+     "nombre": "berenjenas grandes (unos 1,2 kg)"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "sal gorda para desflemar"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "aceite de oliva para dorar"
+    },
+    {
+     "cant": 600,
+     "ud": "ml",
+     "nombre": "tomate frito casero (el del recetario, receta doble)"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "mozzarella (2 bolas), escurrida y en lonchas"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "parmesano rallado"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "cecina en lonchas finas"
+    },
+    {
+     "seccion": "Si las rebozas (opcional)"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 60,
+     "ud": "g",
+     "nombre": "harina"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cortar",
+     "texto": "Corta las berenjenas en rodajas de unos 4 mm."
+    },
+    {
+     "titulo": "Desflemar en sal",
+     "texto": "Capas de berenjena y sal gorda, con peso encima.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Lavar y secar",
+     "texto": "Lávalas bajo el grifo para quitar la sal y sécalas muy bien con papel o un paño."
+    },
+    {
+     "titulo": "Dorar",
+     "texto": "Dóralas por los dos lados en sartén con un poco de aceite, en tandas. Opcional: al horno, o rebozadas en harina y huevo y fritas. Escúrrelas en papel."
+    },
+    {
+     "titulo": "Precalentar",
+     "texto": "Horno a 180 °C, arriba y abajo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Montar la primera capa",
+     "texto": "En la fuente: una capa fina de tomate, berenjena, tomate, mozzarella y parmesano."
+    },
+    {
+     "titulo": "Segunda capa con cecina",
+     "texto": "Berenjena, tomate, mozzarella y parmesano. Encima, una capita de cecina antes de la siguiente berenjena."
+    },
+    {
+     "titulo": "Última capa",
+     "texto": "Berenjena, tomate, mozzarella y parmesano para cerrar."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Hasta que burbujee por los bordes y el queso se dore. Si se dora antes de tiempo, tápala con papel de aluminio.",
+     "seg": 2100
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Fuera del horno antes de cortar, para que las capas se asienten y no se desmorone.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Ojo con la sal: la berenjena ya ha estado en sal y la cecina es salada. No sales las capas.",
+    "Escurre bien la mozzarella para que no suelte agua y quede aguada.",
+    "Cantidades de quesos, cecina y el tiempo de horno, orientativos para una fuente mediana: ajusta a tu gusto.",
+    "Al día siguiente está incluso mejor: recalienta al horno tapada."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Chianti Classico o Montepulciano d'Abruzzo",
+    "porque": "La acidez del tomate y la grasa del queso piden un tinto italiano fresco, con acidez y tanino suave; aguanta también la cecina.",
+    "alt": "Tinto joven de tempranillo, o un rosado con cuerpo."
+   }
   }
  ]
 }
