@@ -2747,11 +2747,11 @@
    "id": "judias-catalana",
    "titulo": "Mac-mongetes",
    "categoria": "Guisos y cuchara",
-   "descripcion": "Judías blancas a la catalana con bacon, cebolla pochada y ajo, vino blanco, pimienta y pimentón. Secas, con caldito o pastosas: siempre buenas.",
+   "descripcion": "Judías blancas a la catalana con bacon, cebolla pochada y ajo, vino blanco, pimienta y pimentón, y butifarra frita aparte. Secas, con caldito o pastosas: siempre buenas.",
    "raciones": 2,
    "unidad": "raciones",
-   "tiempo": "25 min",
-   "foto": null,
+   "tiempo": "30 min",
+   "foto": "fotos/judias-catalana.jpg",
    "ingredientes": [
     {
      "cant": 400,
@@ -2762,6 +2762,10 @@
      "cant": 75,
      "ud": "g",
      "nombre": "bacon en tiras o dados"
+    },
+    {
+     "cant": 2,
+     "nombre": "butifarras catalanas frescas (o salchicha fresca similar)"
     },
     {
      "cant": 0.5,
@@ -2804,6 +2808,11 @@
      "texto": "Enjuágalas bajo el grifo y escúrrelas bien."
     },
     {
+     "titulo": "Freír la butifarra aparte",
+     "texto": "En otra sartén con unas gotas de aceite, a fuego medio, dándole vueltas hasta que esté dorada y hecha por dentro. Córtala en rodajas y resérvala.",
+     "seg": 720
+    },
+    {
      "titulo": "Freír el bacon y apartar",
      "texto": "Fríe el bacon en la sartén con el aceite hasta que suelte la grasa y se dore. Sácalo y resérvalo.",
      "seg": 240
@@ -2820,18 +2829,18 @@
     },
     {
      "titulo": "Al punto que te apetezca",
-     "texto": "Muy secas: así mismo. Con caldito o pastosas: un poco de agua y deja que reduzca hasta donde te guste. Prueba de sal: el bacon ya sala.",
+     "texto": "Muy secas: así mismo. Con caldito o pastosas: un poco de agua y deja que reduzca hasta donde te guste. Mete la butifarra en rodajas en los últimos hervores para que coja sabor. Prueba de sal: el bacon y la butifarra ya salan.",
      "seg": 240
     }
    ],
    "notas": [
-    "Con butifarra en vez de bacon quedan aún más catalanas.",
+    "Si no encuentras butifarra, vale una salchicha fresca de cerdo gorda.",
     "La cantidad de bacon es orientativa."
    ],
    "maridaje": {
     "tipo": "Tinto",
     "vino": "Tinto joven del Penedès o de Montsant (garnacha)",
-    "porque": "Fruta y frescura para la grasa del bacon, sin tapar la judía.",
+    "porque": "Fruta y frescura para la grasa del bacon y la butifarra, sin tapar la judía.",
     "alt": "Un blanco con cuerpo de xarel·lo, o cerveza."
    }
   },
