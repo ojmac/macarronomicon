@@ -4529,6 +4529,159 @@
     "porque": "En Rumanía los mici van siempre con cerveza y mostaza.",
     "alt": "Tinto joven y ligero."
    }
+  },
+  {
+   "id": "bacalao-pilpil",
+   "apodo": "Bacalao al meneo",
+   "titulo": "Bacalao al pil-pil",
+   "categoria": "Pescados",
+   "descripcion": "Lomos de bacalao confitados en aceite con ajo y guindilla, ligados con su gelatina hasta que sale una salsa espesa. Versión base, pendiente de ajustar a la de Óscar.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min + desalado",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "lomos de bacalao desalado con piel (unos 200 g cada uno)"
+    },
+    {
+     "cant": 300,
+     "ud": "ml",
+     "nombre": "aceite de oliva suave"
+    },
+    {
+     "cant": 6,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 1,
+     "nombre": "guindilla"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Ajos",
+     "texto": "Fuego suave: dora los ajos laminados y la guindilla en el aceite. Sácalos y resérvalos, y deja templar el aceite.",
+     "seg": 300
+    },
+    {
+     "titulo": "Confitar",
+     "texto": "Bacalao con la piel hacia arriba en el aceite templado (unos 60-70 °C, que solo haga chup-chup muy flojo). Dale la vuelta a mitad de tiempo. Tiene que soltar la gelatina blanca.",
+     "seg": 600
+    },
+    {
+     "titulo": "Ligar",
+     "texto": "Saca el bacalao. Ve echando el aceite templado poco a poco sobre la gelatina del fondo, moviendo la cazuela en círculos o con un colador como varilla, hasta que espese como una mayonesa ligera.",
+     "seg": 300
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Vuelve el bacalao a la salsa y menea un par de minutos a fuego mínimo. Sirve con los ajos y la guindilla por encima.",
+     "seg": 120
+    }
+   ],
+   "notas": [
+    "Si no liga, el aceite está demasiado caliente: déjalo templar y sigue meneando.",
+    "Con un poco del agua de desalar se liga más fácil.",
+    "Base para el Club Ranero."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Txakoli de Getaria",
+    "porque": "Su acidez y el punto de aguja cortan la untuosidad del pil-pil.",
+    "alt": "Albariño."
+   }
+  },
+  {
+   "id": "bacalao-club-ranero",
+   "apodo": "El bacalao con socios",
+   "titulo": "Bacalao al Club Ranero",
+   "categoria": "Pescados",
+   "descripcion": "Bacalao al pil-pil con una fritada de pimientos, cebolla y tomate mezclada con la salsa. Receta del Club Ranero de Bilbao. Versión base, pendiente de ajustar a la de Óscar.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min + desalado",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Pil-pil"
+    },
+    {
+     "cant": 4,
+     "nombre": "lomos de bacalao desalado con piel"
+    },
+    {
+     "cant": 300,
+     "ud": "ml",
+     "nombre": "aceite de oliva suave"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 1,
+     "nombre": "guindilla"
+    },
+    {
+     "seccion": "Fritada"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas en juliana"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento rojo en tiras"
+    },
+    {
+     "cant": 2,
+     "nombre": "pimientos verdes italianos en tiras"
+    },
+    {
+     "cant": 3,
+     "nombre": "tomates maduros pelados y picados"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "carne de pimiento choricero"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "nombre": "sal y una pizca de azúcar"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Fritada",
+     "texto": "Pocha despacio la cebolla, los pimientos y el ajo en aceite. Añade el tomate y el choricero y deja que se confite hasta que esté meloso. Si quieres, pásala por el pasapurés.",
+     "seg": 2400
+    },
+    {
+     "titulo": "Pil-pil",
+     "texto": "Haz el bacalao al pil-pil: confitado en aceite templado y ligado con su gelatina.",
+     "seg": 900
+    },
+    {
+     "titulo": "Mezclar",
+     "texto": "Incorpora la fritada al pil-pil, meneando, hasta que la salsa quede anaranjada y ligada. Mete el bacalao y dale un par de minutos a fuego mínimo.",
+     "seg": 180
+    }
+   ],
+   "notas": [
+    "Proporción orientativa: una parte de fritada por cada dos de pil-pil."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Txakoli o godello",
+    "porque": "Acidez para el pil-pil y algo de cuerpo para la fritada.",
+    "alt": "Rosado de Navarra."
+   }
   }
  ]
 }
