@@ -253,3 +253,7 @@ body.detail #view{padding-bottom:0}
 .dhero .ph span{font-size:clamp(110px,34vw,220px)}
 .real{color:var(--gold2);font-size:14px;font-weight:500;margin:6px 0 0;letter-spacing:.01em}
 .cap .real{margin:0 0 6px}
+
+.wrow{position:relative}
+.wrow .wcard{padding-right:64px}
+.wadd{position:absolute;top:14px;right:14px}

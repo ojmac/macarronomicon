@@ -26,7 +26,7 @@ const I = {
 /* ---------- estado persistente (solo en este móvil) ---------- */
 const KEY = "macarronomicon";
 const S = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })();
-S.compra ??= {}; S.srv ??= {}; S.ticks ??= {}; S.shopTicks ??= [];
+S.compra ??= {}; S.srv ??= {}; S.ticks ??= {}; S.shopTicks ??= []; S.compraSel ??= {}; S.vinos ??= {};
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
 let DB = { categorias: [], recetas: [] };
@@ -87,11 +87,23 @@ function sheet(html) {
 }
 
 /* ---------- compra ---------- */
-function updBadge() { const n = Object.keys(S.compra).length, b = $("#badge"); b.hidden = !n; b.textContent = n; }
+function updBadge() { const n = Object.keys(S.compra).length + Object.keys(S.vinos).filter(id => !S.compra[id]).length, b = $("#badge"); b.hidden = !n; b.textContent = n; }
+function toggleVino(id) {
+  const r = byId[id]; if (!r?.maridaje) return;
+  if (S.vinos[id]) { delete S.vinos[id]; toast("Vino quitado de la compra"); }
+  else { S.vinos[id] = true; toast("Vino a la compra", "Ver", () => go("compra")); }
+  save(); updBadge();
+}
 function toggleCompra(id) {
   const r = byId[id]; if (!r) return;
-  if (S.compra[id]) { delete S.compra[id]; toast("Quitada de la compra"); }
-  else { S.compra[id] = S.srv[id] || r.raciones; toast("Añadida a la compra", "Ver", () => go("compra")); }
+  if (S.compra[id]) { delete S.compra[id]; delete S.compraSel[id]; toast("Quitada de la compra"); }
+  else {
+    // Si hay ingredientes marcados, solo esos; si no, todos
+    const sel = S.ticks[id] || [];
+    S.compra[id] = S.srv[id] || r.raciones;
+    if (sel.length) S.compraSel[id] = [...sel]; else delete S.compraSel[id];
+    toast(sel.length ? `${sel.length} ingrediente${sel.length > 1 ? "s" : ""} a la compra` : "Añadida a la compra", "Ver", () => go("compra"));
+  }
   save(); updBadge();
 }
 
@@ -191,12 +203,13 @@ function renderRecipe(r) {
       body += `<li><button data-ing="${i}" aria-pressed="${tk.has(i)}"><span class="box">${I.check}</span><span class="q">${esc(x.cant == null ? "" : fmtAmt(x.cant * k, x.ud))}</span><span class="nm">${esc(x.nombre)}</span></button></li>`;
     });
     if (open) body += "</ul>";
-    body += `<div class="tools"><button class="btn" id="addc">${S.compra[r.id] ? I.check + " En la compra" : I.plus + " Añadir a la compra"}</button>${tk.size ? `<button class="btn" id="untick">Desmarcar todo</button>` : ""}</div>`;
+    body += `<div class="tools"><button class="btn" id="addc">${S.compra[r.id] ? I.check + " En la compra" : I.plus + (tk.size ? ` Añadir ${tk.size} a la compra` : " Añadir todo a la compra")}</button>${tk.size ? `<button class="btn" id="untick">Desmarcar todo</button>` : ""}</div>`;
   } else if (tab === "pas") {
     body = `<ol class="steps">${r.pasos.map((s, i) => `<li><button data-step="${i}"><b>${esc(s.titulo)}</b><span>${esc(s.texto)}</span>${s.seg ? `<span class="tb">${I.clock} ${fmtDur(s.seg)}</span>` : ""}</button></li>`).join("")}</ol>`;
   } else if (tab === "mar") {
     const m = r.maridaje;
-    body = `<article class="wine"><span class="tp">${esc(m.tipo)}</span><h3>${esc(m.vino)}</h3><p>${esc(m.porque)}</p>${m.alt ? `<p class="alt"><b>También va:</b> ${esc(m.alt)}</p>` : ""}</article>`;
+    body = `<article class="wine"><span class="tp">${esc(m.tipo)}</span><h3>${esc(m.vino)}</h3><p>${esc(m.porque)}</p>${m.alt ? `<p class="alt"><b>También va:</b> ${esc(m.alt)}</p>` : ""}</article>
+    <div class="tools"><button class="btn" id="addv">${S.vinos[r.id] ? I.check + " Vino en la compra" : I.plus + " Añadir el vino a la compra"}</button></div>`;
   } else {
     body = `<ul class="notes">${r.notas.map(t => `<li>${esc(t)}</li>`).join("")}</ul>`;
   }
@@ -229,9 +242,13 @@ function renderRecipe(r) {
     $("#plus").onclick = () => { S.srv[r.id] = n + 1; if (S.compra[r.id]) S.compra[r.id] = S.srv[r.id]; save(); renderRecipe(r); };
   }
   $$(".seg [data-tab]").forEach(b => b.onclick = () => { tabMem[r.id] = b.dataset.tab; const y = $(".seg").offsetTop; renderRecipe(r); if (scrollY > y) scrollTo(0, $(".seg").offsetTop); });
-  $$("[data-ing]").forEach(b => b.onclick = () => { const i = +b.dataset.ing; tk.has(i) ? tk.delete(i) : tk.add(i); S.ticks[r.id] = [...tk]; save(); b.setAttribute("aria-pressed", tk.has(i)); });
-  $("#untick") && ($("#untick").onclick = () => { delete S.ticks[r.id]; save(); renderRecipe(r); });
+  $$("[data-ing]").forEach(b => b.onclick = () => { const i = +b.dataset.ing; tk.has(i) ? tk.delete(i) : tk.add(i); S.ticks[r.id] = [...tk];
+    // Si la receta ya está en la compra, la selección manda: marcados = solo esos; ninguno = todos
+    if (S.compra[r.id]) { if (tk.size) S.compraSel[r.id] = [...tk]; else delete S.compraSel[r.id]; }
+    save(); const y = scrollY; renderRecipe(r); scrollTo(0, y); });
+  $("#untick") && ($("#untick").onclick = () => { delete S.ticks[r.id]; delete S.compraSel[r.id]; save(); renderRecipe(r); });
   $$("[data-step]").forEach(b => b.onclick = () => openCook(r.id, +b.dataset.step));
+  $("#addv") && ($("#addv").onclick = () => { toggleVino(r.id); renderRecipe(r); });
 }
 
 /* ---------- Bodega ---------- */
@@ -243,9 +260,10 @@ function renderBodega() {
   $("#view").innerHTML = `<header class="phead"><div class="wrap"><h1>La bodega</h1><p>Qué beber con cada receta, y por qué.</p></div></header>
   <div class="wrap">
     <div class="filters">${types.map(t => `<button class="pill" data-t="${esc(t)}" aria-pressed="${t === wineType}">${esc(t)}</button>`).join("")}</div>
-    <div class="wl">${list.map(r => `<a class="wcard" href="#r-${r.id}" data-r="${r.id}"><div class="th">${art({ ...r, foto: null })}</div><div><small>${esc(r.maridaje.tipo)}</small><b>${esc(nm(r))}</b><em>${esc(r.maridaje.vino)}</em></div></a>`).join("")}</div>
+    <div class="wl">${list.map(r => `<div class="wrow"><a class="wcard" href="#r-${r.id}" data-r="${r.id}"><div class="th">${art({ ...r, foto: null })}</div><div><small>${esc(r.maridaje.tipo)}</small><b>${esc(nm(r))}</b><em>${esc(r.maridaje.vino)}</em></div></a><button class="circ line wadd ${S.vinos[r.id] ? "on" : ""}" data-v="${r.id}" aria-label="Añadir el vino a la compra">${S.vinos[r.id] ? I.check : I.plus}</button></div>`).join("")}</div>
   </div>`;
   $$("[data-t]").forEach(b => b.onclick = () => { wineType = b.dataset.t; renderBodega(); });
+  $$("[data-v]").forEach(b => b.onclick = () => { toggleVino(b.dataset.v); const on = !!S.vinos[b.dataset.v]; b.classList.toggle("on", on); b.innerHTML = on ? I.check : I.plus; });
   $$("[data-r]").forEach(a => a.addEventListener("click", () => { tabMem[a.dataset.r] = "mar"; }));
 }
 
@@ -284,26 +302,33 @@ function shopList() {
   const items = new Map();
   for (const [id, n] of Object.entries(S.compra)) {
     const r = byId[id]; if (!r) continue;
-    const k = r.fija ? 1 : n / r.raciones;
-    r.ingredientes.forEach(x => {
-      if (!x.nombre) return;
+    const k = r.fija ? 1 : n / r.raciones, sel = S.compraSel[id] ? new Set(S.compraSel[id]) : null;
+    r.ingredientes.forEach((x, i) => {
+      if (!x.nombre || (sel && !sel.has(i))) return;
       const key = norm(x.nombre) + "|" + (x.ud || "");
       const it = items.get(key) || { nombre: x.nombre, ud: x.ud, cant: null, from: new Set(), key };
       if (x.cant != null) it.cant = (it.cant || 0) + x.cant * k;
       it.from.add(nm(r)); items.set(key, it);
     });
   }
+  for (const id of Object.keys(S.vinos)) {
+    const r = byId[id]; if (!r?.maridaje) continue;
+    const key = "vino|" + norm(r.maridaje.vino);
+    const it = items.get(key) || { nombre: r.maridaje.vino, ud: null, cant: null, from: new Set(), key, vino: true };
+    it.from.add(nm(r)); items.set(key, it);
+  }
   return [...items.values()];
 }
 function renderCompra() {
   const ids = Object.keys(S.compra).filter(id => byId[id]);
+  const vids = Object.keys(S.vinos).filter(id => byId[id]?.maridaje);
   const list = shopList(), done = new Set(S.shopTicks);
   const pend = list.filter(it => !done.has(it.key)), got = list.filter(it => done.has(it.key));
-  const li = it => `<li><button data-k="${esc(it.key)}" aria-pressed="${done.has(it.key)}"><span class="box">${I.check}</span><span class="nm">${esc(it.nombre)}${it.from.size > 1 ? `<span class="from">${it.from.size} recetas</span>` : ""}</span><span class="q">${esc(it.cant == null ? "" : fmtAmt(it.cant, it.ud))}</span></button></li>`;
-  $("#view").innerHTML = `<header class="phead"><div class="wrap"><h1>La compra</h1><p>${ids.length ? "Ajusta las raciones y tacha según lo metas en el carro." : "Añade recetas con el botón + y aquí se junta todo."}</p></div></header>
+  const li = it => `<li><button data-k="${esc(it.key)}" aria-pressed="${done.has(it.key)}"><span class="box">${I.check}</span><span class="nm">${esc(it.nombre)}${it.from.size > 1 ? `<span class="from">${it.from.size} recetas</span>` : ""}</span><span class="q">${esc(it.vino ? "1 botella" : it.cant == null ? "" : fmtAmt(it.cant, it.ud))}</span></button></li>`;
+  $("#view").innerHTML = `<header class="phead"><div class="wrap"><h1>La compra</h1><p>${ids.length || vids.length ? "Ajusta las raciones y tacha según lo metas en el carro." : "Añade recetas con el botón + y aquí se junta todo."}</p></div></header>
   <div class="wrap">
-    ${ids.length ? `<div class="cart">${ids.map(id => { const r = byId[id]; return `<div class="citem"><a class="th" href="#r-${id}">${art({ ...r, foto: null })}</a><div><b>${esc(nm(r))}</b><small>${esc(r.apodo ? r.titulo : r.unidad)}</small></div>
-      ${r.fija ? `<button class="circ" data-del="${id}" aria-label="Quitar">${I.x}</button>` : `<span class="chip stepper"><button data-dn="${id}" aria-label="Menos">−</button><output>${S.compra[id]}</output><button data-up="${id}" aria-label="Más">+</button></span>`}</div>`; }).join("")}</div>
+    ${ids.length || vids.length ? `<div class="cart">${ids.map(id => { const r = byId[id]; return `<div class="citem"><a class="th" href="#r-${id}">${art({ ...r, foto: null })}</a><div><b>${esc(nm(r))}</b><small>${S.compraSel[id] ? `${S.compraSel[id].length} de ${r.ingredientes.filter(x => x.nombre).length} ingredientes` : esc(r.apodo ? r.titulo : r.unidad)}</small></div>
+      ${r.fija ? `<button class="circ" data-del="${id}" aria-label="Quitar">${I.x}</button>` : `<span class="chip stepper"><button data-dn="${id}" aria-label="Menos">−</button><output>${S.compra[id]}</output><button data-up="${id}" aria-label="Más">+</button></span>`}</div>`; }).join("")}${vids.map(id => { const r = byId[id]; return `<div class="citem"><a class="th" href="#r-${id}">${art({ ...r, foto: null })}</a><div><b>${esc(r.maridaje.vino)}</b><small>Vino para ${esc(nm(r))}</small></div><button class="circ" data-delv="${id}" aria-label="Quitar">${I.x}</button></div>`; }).join("")}</div>
     <div class="cta"><button class="btn gold" id="copy">${I.copy} Copiar lista</button><button class="btn" id="share">${I.share} Compartir</button></div>
     <div class="shop"><div class="sect"><h2>Por comprar</h2><span>${pend.length}</span></div><ul class="ing">${pend.map(li).join("") || `<li class="empty">Todo en el carro.</li>`}</ul>
     ${got.length ? `<div class="sect"><h2>En el carro</h2><span>${got.length}</span></div><ul class="ing">${got.map(li).join("")}</ul>` : ""}</div>
@@ -312,15 +337,16 @@ function renderCompra() {
   </div>`;
   const re = () => { const y = scrollY; renderCompra(); scrollTo(0, y); updBadge(); };
   $$("[data-k]").forEach(b => b.onclick = () => { const k = b.dataset.k; S.shopTicks = done.has(k) ? S.shopTicks.filter(x => x !== k) : [...S.shopTicks, k]; save(); re(); });
-  $$("[data-dn]").forEach(b => b.onclick = () => { const id = b.dataset.dn; if (S.compra[id] <= 1) delete S.compra[id]; else S.compra[id]--; save(); re(); });
+  $$("[data-dn]").forEach(b => b.onclick = () => { const id = b.dataset.dn; if (S.compra[id] <= 1) { delete S.compra[id]; delete S.compraSel[id]; } else S.compra[id]--; save(); re(); });
   $$("[data-up]").forEach(b => b.onclick = () => { S.compra[b.dataset.up]++; save(); re(); });
-  $$("[data-del]").forEach(b => b.onclick = () => { delete S.compra[b.dataset.del]; save(); re(); });
-  if (!ids.length) return;
-  const text = () => "🛒 Lista de la compra\n" + ids.map(id => `· ${nm(byId[id])}${byId[id].fija ? "" : ` (${S.compra[id]} ${byId[id].unidad})`}`).join("\n") + "\n\n" +
+  $$("[data-del]").forEach(b => b.onclick = () => { delete S.compra[b.dataset.del]; delete S.compraSel[b.dataset.del]; save(); re(); });
+  $$("[data-delv]").forEach(b => b.onclick = () => { delete S.vinos[b.dataset.delv]; save(); re(); });
+  if (!ids.length && !vids.length) return;
+  const text = () => "🛒 Lista de la compra\n" + [...ids.map(id => `· ${nm(byId[id])}${byId[id].fija ? "" : ` (${S.compra[id]} ${byId[id].unidad})`}`), ...vids.map(id => `· Vino: ${byId[id].maridaje.vino}`)].join("\n") + "\n\n" +
     pend.map(it => `- ${it.cant == null ? "" : fmtAmt(it.cant, it.ud) + " de "}${it.nombre}`).join("\n");
   $("#copy").onclick = async () => { try { await navigator.clipboard.writeText(text()); toast("Lista copiada"); } catch (e) { sheetText(text()); } };
   $("#share").onclick = () => shareText(text(), "Lista de la compra");
-  $("#empty").onclick = () => { S.compra = {}; S.shopTicks = []; save(); re(); };
+  $("#empty").onclick = () => { S.compra = {}; S.compraSel = {}; S.vinos = {}; S.shopTicks = []; save(); re(); };
 }
 async function shareText(t, title) {
   if (navigator.share) { try { await navigator.share({ title, text: t }); return; } catch (e) { if (e.name === "AbortError") return; } }
@@ -390,6 +416,8 @@ async function load() {
   DB.recetas.sort((a, b) => nm(a).localeCompare(nm(b), "es", { sensitivity: "base" }));
   byId = Object.fromEntries(DB.recetas.map(r => [r.id, r]));
   for (const id of Object.keys(S.compra)) if (!byId[id]) delete S.compra[id];
+  for (const id of Object.keys(S.compraSel)) if (!S.compra[id]) delete S.compraSel[id];
+  for (const id of Object.keys(S.vinos)) if (!byId[id]?.maridaje) delete S.vinos[id];
   updBadge(); route();
 }
 load();
