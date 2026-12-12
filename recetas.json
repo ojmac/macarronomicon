@@ -2720,6 +2720,105 @@
     "porque": "Cuerpo suficiente para el jamón y el majado de frutos secos, y frescura para la trucha.",
     "alt": "Un tinto joven de mencía, ligeramente fresco."
    }
+  },
+  {
+   "id": "judias-catalana",
+   "titulo": "Judías a la catalana con cebolla y bacon",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Alubias blancas salteadas con bacon, cebolla y ajo, con un toque de vino blanco, pimienta y, si apetece, pimentón.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "alubias blancas cocidas, escurridas (2 botes)"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "bacon en tiras o dados"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla grande en juliana"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce (opcional)"
+    },
+    {
+     "nombre": "sal, al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Escurrir las judías",
+     "texto": "Si son de bote, enjuágalas bajo el grifo y escúrrelas bien."
+    },
+    {
+     "titulo": "Dorar el bacon",
+     "texto": "En una sartén grande con el aceite, dora el bacon hasta que suelte la grasa y empiece a quedar crujiente.",
+     "seg": 240
+    },
+    {
+     "titulo": "Pochar la cebolla",
+     "texto": "Añade la cebolla y pocha a fuego medio en la grasa del bacon hasta que esté blanda y doradita.",
+     "seg": 600
+    },
+    {
+     "titulo": "Ajo",
+     "texto": "Echa el ajo y rehoga sin que se queme.",
+     "seg": 60
+    },
+    {
+     "titulo": "Pimentón (opcional)",
+     "texto": "Si lo usas, aparta la sartén del fuego, echa el pimentón y remueve unos segundos para que no amargue.",
+     "seg": 15
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Vuelve al fuego, echa el vino blanco y deja que se evapore el alcohol.",
+     "seg": 120
+    },
+    {
+     "titulo": "Saltear las judías",
+     "texto": "Añade las judías y la pimienta. Saltea con cuidado para que no se rompan y tomen el sabor. Prueba de sal al final: el bacon ya sala.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Con butifarra en vez de bacon queda aún más catalana.",
+    "Cantidades orientativas: ajusta a tu gusto."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven del Penedès o de Montsant (garnacha)",
+    "porque": "Fruta y frescura para la grasa del bacon, sin tapar la judía.",
+    "alt": "Un blanco con cuerpo de xarel·lo, o cerveza."
+   }
   }
  ]
 }
