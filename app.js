@@ -384,6 +384,8 @@ async function load() {
     $("#view").innerHTML = `<div class="boot"><p class="brand">Macarronomicón</p><p class="tag">No se pudo abrir el libro. Revisa la conexión y vuelve a intentarlo.</p></div>`;
     return;
   }
+  // Orden alfabético por el nombre que se ve (apodo o título), sin mirar tildes ni mayúsculas
+  DB.recetas.sort((a, b) => nm(a).localeCompare(nm(b), "es", { sensitivity: "base" }));
   byId = Object.fromEntries(DB.recetas.map(r => [r.id, r]));
   for (const id of Object.keys(S.compra)) if (!byId[id]) delete S.compra[id];
   updBadge(); route();
