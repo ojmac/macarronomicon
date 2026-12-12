@@ -2957,6 +2957,173 @@
     "porque": "Tinto ligero con notas terrosas que casa con el boletus, y acidez para la mantequilla y el parmesano.",
     "alt": "Godello fermentado en barrica."
    }
+  },
+  {
+   "id": "paella",
+   "apodo": "La Paella del Tacto y la Prudencia",
+   "titulo": "Paella de pollo, conejo y secreto",
+   "categoria": "Masas y arroces",
+   "descripcion": "Paella de leña o fuego grande: carne muy dorada, judía plana, garrofón, majado de tomate y caldo que hierve con la carne antes del arroz.",
+   "raciones": 8,
+   "unidad": "personas",
+   "tiempo": "1 h 45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "pollo troceado pequeño"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "conejo troceado"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "secreto ibérico en trozos (o costillas de cerdo)"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "ud": "cdta",
+     "nombre": "sal para la carne"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "judía verde plana troceada"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "garrofón (cocido o congelado)"
+    },
+    {
+     "seccion": "Majado de tomate"
+    },
+    {
+     "cant": 350,
+     "ud": "g",
+     "nombre": "tomate natural rallado o triturado"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pastilla de caldo de ave"
+    },
+    {
+     "cant": 0.25,
+     "ud": "cdta",
+     "nombre": "pimienta molida"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "coñac o vino blanco"
+    },
+    {
+     "seccion": "Caldo y arroz"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 3,
+     "ud": "l",
+     "nombre": "caldo de pollo y agua (mitad y mitad), y algo más caliente de reserva"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "colorante alimentario (o azafrán)"
+    },
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "arroz redondo (bomba o senia)"
+    },
+    {
+     "nombre": "sal, al gusto"
+    },
+    {
+     "cant": 2,
+     "nombre": "ramitas de romero"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar el fuego",
+     "texto": "Paellera bien nivelada, el aceite y fuego medio-alto. Deja batido el majado: tomate, ajo, pastilla, pimienta y coñac o vino."
+    },
+    {
+     "titulo": "Freír la carne",
+     "texto": "Sala la carne y fríela moviéndola hasta que esté muy, muy dorada. Así deja más sabor y encoge, y luego cabe más arroz. Si ves que sobra carne, quítala ya frita y cómetela de aperitivo.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Judía y garrofón",
+     "texto": "Con la carne casi frita, echa la judía troceada y el garrofón y rehoga.",
+     "seg": 600
+    },
+    {
+     "titulo": "Majado de tomate",
+     "texto": "Unos 10 minutos después de la judía, echa el majado y fríelo hasta que pierda el agua y se reduzca.",
+     "seg": 600
+    },
+    {
+     "titulo": "Pimentón",
+     "texto": "Con el tomate casi frito, echa el pimentón y remueve muy poco tiempo, que no amargue. Enseguida, el líquido.",
+     "seg": 20
+    },
+    {
+     "titulo": "Caldo y hervor",
+     "texto": "Echa el caldo y el agua y deja hervir para que la carne suelte su sabor. Añade el colorante y prueba de sal: el caldo tiene que quedar algo salado. Guarda caldo caliente aparte por si falta al final.",
+     "seg": 1200
+    },
+    {
+     "titulo": "El arroz",
+     "texto": "El caldo tiene que llegar casi hasta arriba, pero sin pasarte, que si no no cabe el arroz. Reparte el arroz en surco o en cruz, ajustando la cantidad al caldo que haya. Extiéndelo y ya no se remueve más. Fuego fuerte.",
+     "seg": 540
+    },
+    {
+     "titulo": "Bajar y redondear",
+     "texto": "Baja a fuego medio y ve redondeando sin ponerlo demasiado alto. Si sobra caldo, quítalo con un cucharón; si falta, añade caldo o agua muy caliente.",
+     "seg": 480
+    },
+    {
+     "titulo": "Romero",
+     "texto": "Cuando falten unos 5 minutos, pon unas ramitas de romero por encima.",
+     "seg": 300
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Quita el romero y déjala reposar un momento antes de servir."
+    }
+   ],
+   "notas": [
+    "Tacto y prudencia: ve jugando con todos los ingredientes según lo que veas en la paellera. ¡Saldrá bien!",
+    "Para 15: 2 kg de pollo, 1 kg de conejo, 1 kg de secreto, 600 g de judía, 300 g de garrofón, 600 g de tomate, 6 l de caldo y entre 2 y 2,5 kg de arroz. La app lo calcula si pones 15 personas.",
+    "El arroz manda el caldo: cuenta unas 3 partes de líquido por 1 de arroz y ajusta en el momento.",
+    "Si vas a hacerla fuera, llévate de casa el pimentón, el colorante, los ajos y la pastilla de caldo.",
+    "Variante: con costillas de cerdo (unos 400 g para 8) en lugar de secreto y conejo."
+   ],
+   "maridaje": {
+    "tipo": "Rosado",
+    "vino": "Rosado de bobal de Utiel-Requena",
+    "porque": "Fresco y con fruta, aguanta la carne y no se pelea con el arroz; es de la tierra de la paella.",
+    "alt": "Tinto joven valenciano o cerveza bien fría."
+   }
   }
  ]
 }
