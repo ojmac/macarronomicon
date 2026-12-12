@@ -4644,6 +4644,15 @@
      "nombre": "cebolla en juliana"
     },
     {
+     "cant": 2,
+     "nombre": "tomates maduros pelados y picados (opcional)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "carne de pimiento choricero (opcional)"
+    },
+    {
      "nombre": "aceite de oliva para freír"
     },
     {
@@ -4658,12 +4667,12 @@
     },
     {
      "titulo": "Zanahoria y cebolla",
-     "texto": "En el mismo aceite, fríe la zanahoria y la cebolla hasta que estén blandas.",
+     "texto": "En el mismo aceite, fríe la zanahoria y la cebolla hasta que estén blandas. Si lo haces con tomate y choricero, añádelos aquí y deja que se confiten.",
      "seg": 900
     },
     {
      "titulo": "Batir la salsa",
-     "texto": "Bate la mitad de los pimientos con la zanahoria y la cebolla hasta que quede una salsa fina. Si está espesa, aclárala con un poco de agua o del aceite. Prueba de sal. La otra mitad de los pimientos se queda entera."
+     "texto": "Bate la mitad de los pimientos con la zanahoria y la cebolla (y el tomate y el choricero, si van) hasta que quede una salsa fina. Si está espesa, aclárala con un poco de agua o del aceite. Prueba de sal. La otra mitad de los pimientos se queda entera."
     },
     {
      "titulo": "Pil-pil",
@@ -4677,6 +4686,7 @@
     }
    ],
    "notas": [
+    "El tomate y el choricero son opcionales: con ellos la salsa sale más roja y más clásica.",
     "Todo se puede dejar hecho por fases: pimientos y salsa antes, y el pil-pil al final.",
     "Si el pil-pil no liga, el aceite está demasiado caliente: déjalo templar y sigue meneando."
    ],
