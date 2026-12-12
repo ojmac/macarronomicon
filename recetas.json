@@ -4696,6 +4696,282 @@
     "porque": "Acidez para el pil-pil y algo de cuerpo para la fritada.",
     "alt": "Rosado de Navarra."
    }
+  },
+  {
+   "id": "brocoli-ostras-huevo",
+   "apodo": "El brócoli que se cree chino",
+   "titulo": "Brócoli salteado con salsa de ostras y huevo frito",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Brócoli crujiente salteado con ajo y salsa de ostras, con un huevo frito de yema líquida encima. Cena rápida en 15 minutos.",
+   "raciones": 1,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "brócoli en ramilletes"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cda",
+     "nombre": "salsa de ostras"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "agua"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo"
+    },
+    {
+     "nombre": "guindilla o copos de chile (opcional)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "semillas de sésamo (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Escaldar el brócoli",
+     "texto": "Cuece el brócoli en agua hirviendo con sal hasta que esté verde intenso pero todavía firme. Escúrrelo bien.",
+     "seg": 120
+    },
+    {
+     "titulo": "Dorar el ajo",
+     "texto": "Sartén o wok a fuego fuerte con 1 cda de aceite, el ajo y la guindilla, hasta que el ajo empiece a dorarse.",
+     "seg": 45
+    },
+    {
+     "titulo": "Saltear",
+     "texto": "Echa el brócoli y saltéalo a fuego fuerte, sin removerlo mucho, para que se tueste un poco por los bordes.",
+     "seg": 180
+    },
+    {
+     "titulo": "Glasear con salsa de ostras",
+     "texto": "Mezcla la salsa de ostras con el agua, échala por encima y saltea hasta que el brócoli quede brillante y glaseado. Sírvelo.",
+     "seg": 60
+    },
+    {
+     "titulo": "Freír el huevo",
+     "texto": "En la misma sartén, con el resto del aceite bien caliente, fríe el huevo con la clara crujiente y la yema líquida. Ponlo encima y termina con el sésamo.",
+     "seg": 90
+    }
+   ],
+   "notas": [
+    "No le pongas sal al salteado, que la salsa de ostras ya sala.",
+    "Rompe la yema por encima del brócoli: la yema se mezcla con la salsa y está buenísima."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Lager bien fría",
+    "porque": "Limpia el umami y el salado de la salsa de ostras.",
+    "alt": "Un verdejo joven."
+   }
+  },
+  {
+   "id": "carrillada-salsa-ostras",
+   "apodo": "La carrillada con perlas",
+   "titulo": "Carrillada de cerdo con salsa de ostras",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Carrillada en salsa de toda la vida, con salsa de ostras para darle más fondo y sabor.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "3 h (45 min en exprés)",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "carrilleras de cerdo"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "vino tinto"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "caldo de carne o agua"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "salsa de ostras"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "nombre": "sal y pimienta negra"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar y sazonar",
+     "texto": "Quita a las carrilleras la grasa y las telillas más gordas. Salpimienta y pásalas por la harina."
+    },
+    {
+     "titulo": "Sellar la carne",
+     "texto": "Calienta el aceite en una olla y dora las carrilleras a fuego fuerte por los dos lados. Sácalas y resérvalas.",
+     "seg": 360
+    },
+    {
+     "titulo": "Pochar la verdura",
+     "texto": "En el mismo aceite, pocha a fuego medio la cebolla, la zanahoria, el puerro y el ajo, todo picado, hasta que esté blando y algo dorado.",
+     "seg": 900
+    },
+    {
+     "titulo": "Salsa de ostras y vino",
+     "texto": "Echa la salsa de ostras, remueve 1 minuto y añade el vino. Deja que reduzca para que se vaya el alcohol.",
+     "seg": 300
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Vuelve a meter las carrilleras, añade el caldo y el laurel, tapa y deja a fuego suave hasta que se deshagan con el tenedor (en olla exprés, 40-45 min). Mira de vez en cuando por si hay que añadir un poco de agua.",
+     "seg": 9000
+    },
+    {
+     "titulo": "Triturar la salsa",
+     "texto": "Saca la carne y el laurel. Tritura la salsa, ponla a punto de sal (sala poco, que la salsa de ostras ya lleva) y redúcela si está muy líquida. Vuelve a meter las carrilleras 5 minutos.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Mejor de un día para otro.",
+    "Va de lujo con puré de patata o patatas fritas."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Ribera del Duero roble",
+    "porque": "Fruta y algo de madera para una salsa con mucho fondo.",
+    "alt": "Un Rioja crianza."
+   }
+  },
+  {
+   "id": "pollo-ostras-miel-limon",
+   "apodo": "El pollo lacado de andar por casa",
+   "titulo": "Pollo al horno con salsa de ostras, miel y limón",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Contramuslos de pollo al horno caramelizados, con la piel crujiente y un toque dulce y salado.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 8,
+     "nombre": "contramuslos de pollo con piel"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "salsa de ostras"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "miel"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (zumo)"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "pimienta negra"
+    },
+    {
+     "cant": 4,
+     "nombre": "patatas medianas (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar la marinada",
+     "texto": "Mezcla en un bol la salsa de ostras, la miel, el zumo de limón, el ajo, el aceite y la pimienta."
+    },
+    {
+     "titulo": "Marinar",
+     "texto": "Unta bien el pollo con la marinada y déjalo en la nevera. Si tienes tiempo, mejor un par de horas.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Precalentar el horno",
+     "texto": "Horno a 200 ºC. Si pones patatas, córtalas en rodajas de 1 cm y ponlas en la base de la bandeja con un poco de aceite y sal.",
+     "seg": 600
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Pon el pollo con la piel hacia arriba sobre las patatas y echa por encima la marinada que haya sobrado. Hornea a 200 ºC.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Barnizar y dorar",
+     "texto": "Riega el pollo con los jugos de la bandeja y hornea hasta que la piel quede oscura y caramelizada. Si se dora demasiado rápido, tápalo con papel de aluminio.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "No le eches sal al pollo, con la salsa de ostras ya va bien.",
+    "La miel se quema rápido: vigila los últimos minutos."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Su acidez y su punto cítrico equilibran el dulce de la miel y lo salado de la salsa.",
+    "alt": "Una cerveza tostada."
+   }
   }
  ]
 }
