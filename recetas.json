@@ -3435,6 +3435,88 @@
     "porque": "Fruta y acidez para el tomate y el queso, sin tapar el rebozado.",
     "alt": "Una cerveza lager bien fría."
    }
+  },
+  {
+   "id": "revuelto-tagarninas",
+   "apodo": "Tagarninas sin pinchos ni rencor",
+   "titulo": "Revuelto de tagarninas",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Tagarninas salteadas con ajos dorados y huevo revuelto jugoso. Si quieres, con setas y gambas.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "25 min",
+   "foto": "fotos/revuelto-tagarninas.jpg",
+   "ingredientes": [
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "tagarninas limpias (solo la penca, sin hojas ni pinchos)"
+    },
+    {
+     "cant": 4,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo enteros, pelados"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Opcional"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "setas o champiñones en trozos"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "gambas peladas"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar",
+     "texto": "Quita hojas y pinchos y quédate con la penca. Córtala en tiras o trozos de 4-5 cm y lávala bien."
+    },
+    {
+     "titulo": "Escaldar",
+     "texto": "Hiérvelas en agua con sal para quitarles el amargor y que se ablanden. Escurre bien.",
+     "seg": 300
+    },
+    {
+     "titulo": "Dorar los ajos",
+     "texto": "Ajos enteros en el aceite a fuego medio hasta que estén dorados por fuera y tiernos.",
+     "seg": 180
+    },
+    {
+     "titulo": "Saltear",
+     "texto": "Añade las tagarninas (y las setas, si van) y saltea hasta que pierdan el agua. Si llevas gambas, échalas al final, solo hasta que cambien de color.",
+     "seg": 300
+    },
+    {
+     "titulo": "Revolver",
+     "texto": "Baja el fuego, echa los huevos batidos con sal y pimienta y remueve sin parar. Apaga cuando aún esté jugoso: el calor de la sartén lo termina."
+    }
+   ],
+   "notas": [
+    "Fuera de temporada valen las de bote o congeladas: sáltate el escaldado.",
+    "Las setas, mejor salteadas antes a fuego fuerte para que no suelten agua en el revuelto."
+   ],
+   "maridaje": {
+    "tipo": "Generoso",
+    "vino": "Manzanilla o fino",
+    "porque": "Plato de campo andaluz: el generoso seco aguanta el amargor de la tagarnina y el ajo.",
+    "alt": "Blanco joven de verdejo."
+   }
   }
  ]
 }
