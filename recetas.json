@@ -2172,6 +2172,199 @@
     "porque": "Fruta roja y poco tanino para el umami salado de la salsa de ostras; la madera y los taninos duros chocarían.",
     "alt": "Riesling semiseco o una cerveza lager bien fría."
    }
+  },
+  {
+   "id": "tartar-salmon",
+   "titulo": "Tartar de salmón del chef francés",
+   "categoria": "Pescados",
+   "descripcion": "Salmón a cuchillo con limón, ajo, jengibre, cebolleta, chalota, cilantro y eneldo, ligado con huevos de codorniz crudos. Reposa 30 minutos.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "salmón sin piel ni espinas (congelado antes al menos 5 días)"
+    },
+    {
+     "cant": 4,
+     "nombre": "huevos de codorniz muy frescos"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (zumo)"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 15,
+     "ud": "g",
+     "nombre": "jengibre fresco (un trozo como una nuez)"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebolletas"
+    },
+    {
+     "cant": 4,
+     "nombre": "chalotas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "cilantro fresco picado (al gusto)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "eneldo fresco picado (al gusto)"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "sal fina"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Descongelar",
+     "texto": "La noche antes, pasa el salmón del congelador a la nevera para que se descongele despacio.",
+     "seg": 43200
+    },
+    {
+     "titulo": "Picar las verduras",
+     "texto": "Pica muy fino las chalotas y las cebolletas (la parte blanca y algo de la verde). Ralla el ajo y el jengibre. Pica el cilantro y el eneldo."
+    },
+    {
+     "titulo": "Cortar el salmón",
+     "texto": "Sécalo y córtalo a cuchillo en dados de unos 5 mm. No lo tritures. Guárdalo en la nevera en un bol de cristal."
+    },
+    {
+     "titulo": "Hacer el aliño",
+     "texto": "Mezcla el zumo del limón, el aceite, el ajo, el jengibre y la sal. Casca los huevos de codorniz con un cuchillo de sierra, añádelos enteros y bate hasta integrar."
+    },
+    {
+     "titulo": "Mezclar",
+     "texto": "Junta el salmón con las chalotas, la cebolleta y las hierbas. Añade el aliño y mezcla con suavidad."
+    },
+    {
+     "titulo": "Reposar en la nevera",
+     "texto": "Film pegado a la superficie y a la nevera. Antes de servir, remueve, prueba y ajusta la sal.",
+     "seg": 1800
+    }
+   ],
+   "notas": [
+    "El reposo con el limón lo deja algo más firme por fuera, como un ceviche suave. Si algún día lo quieres más crudo, guarda la mitad del zumo y échala al servir.",
+    "No lo dejes mucho más de una hora: se queda gomoso.",
+    "Huevos crudos: muy frescos y todo en frío hasta servir.",
+    "La víspera puedes dejar picadas las verduras y cortado el salmón, en recipientes separados.",
+    "Para el tartar, los trozos más irregulares del salmón; los más gruesos, para ahumar."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Chablis o un Albariño de Rías Baixas",
+    "porque": "Acidez y mineralidad que acompañan al limón y a la grasa del salmón sin tapar las hierbas.",
+    "alt": "Cava brut nature o champán."
+   }
+  },
+  {
+   "id": "salmon-ahumado",
+   "titulo": "Salmón ahumado casero",
+   "categoria": "Curados",
+   "descripcion": "Curado con mitad sal y mitad azúcar moreno, con sal ahumada del Mercadona para el sabor a humo. Sin ahumador.",
+   "raciones": 10,
+   "unidad": "raciones de 100 g",
+   "tiempo": "3 días",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "salmón con piel, sin espinas (congelado antes al menos 5 días)"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "sal gorda normal (no fina ni yodada)"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "sal ahumada Mercadona"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "azúcar moreno"
+    },
+    {
+     "cant": 2,
+     "ud": "cdta",
+     "nombre": "pimienta negra recién molida"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva suave"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Descongelar en nevera",
+     "texto": "La noche antes de curar, pasa el salmón a la nevera. Ya descongelado, quita las espinas con pinzas, sécalo, pésalo y mide con una regla la parte más gruesa. Pon tantas raciones como cientos de gramos pese (650 g → 6,5) y la mezcla se recalcula.",
+     "seg": 86400
+    },
+    {
+     "titulo": "Preparar la mezcla",
+     "texto": "Mezcla las dos sales, el azúcar moreno y la pimienta. Para un humo más suave: 50 g de ahumada y 200 g de normal por kilo."
+    },
+    {
+     "titulo": "Curar con peso",
+     "texto": "En fuente de cristal o plástico (no metálica): cama de mezcla, el salmón con la piel abajo y cubierto con el resto, más en la parte gruesa. Film, peso encima (2-3 bricks) y a la nevera. Según el grosor máximo: 2 cm → 12 h; 3 cm → 18 h; 4 cm → 24 h; 4,5 cm o más → 30 h. Más firme, como el de tienda: +6 h. A mitad, tira el líquido. El temporizador va a 18 h (3 cm).",
+     "seg": 64800
+    },
+    {
+     "titulo": "Lavar y secar",
+     "texto": "Quita la mezcla, enjuaga con agua fría y seca muy bien. La parte gruesa debe estar firme, como un músculo en tensión."
+    },
+    {
+     "titulo": "Orear destapado",
+     "texto": "En rejilla dentro de la nevera, sin tapar. La superficie queda seca y brillante y la sal empieza a repartirse.",
+     "seg": 43200
+    },
+    {
+     "titulo": "Reposar envuelto",
+     "texto": "Úntalo con un poco de aceite, envuélvelo bien en film y un día en la nevera. Así la sal se iguala y no sabe salado por fuera y crudo por dentro.",
+     "seg": 86400
+    },
+    {
+     "titulo": "Lonchear",
+     "texto": "30 minutos al congelador para cortarlo mejor. Con cuchillo largo y muy afilado, lonchas finas casi horizontales, de la cola a la cabeza, separándolas de la piel. Prueba una antes de cortarlo todo.",
+     "seg": 1800
+    }
+   ],
+   "notas": [
+    "Para que sepa como el de tienda: nada de cítricos ni eneldo. Solo sal, sal ahumada, azúcar y pimienta.",
+    "Variante: ralladura de 1 naranja por kilo (solo la parte naranja) en la mezcla. El eneldo, mejor fresco por encima al servir.",
+    "Conservación: envuelto o al vacío y a 4 °C como mucho, 5-6 días. Lo que no vayas a gastar, congélalo al vacío.",
+    "Calendario tipo: descongelar la noche del día 1, curar la noche del 2, lavar y orear el 3, envolver la mañana del 4 y listo el 5. Para dos fiestas separadas, haz dos tandas.",
+    "Si sale salado: lonchas 10 minutos en agua fría y secar. La próxima vez, 4-6 horas menos de cura."
+   ],
+   "maridaje": {
+    "tipo": "Espumoso",
+    "vino": "Cava brut nature o champán",
+    "porque": "La burbuja y la acidez limpian la grasa y el humo; el clásico de Navidad.",
+    "alt": "Fino o manzanilla muy fríos, o un Riesling seco."
+   }
   }
  ]
 }
