@@ -2968,7 +2968,7 @@
    "raciones": 8,
    "unidad": "personas",
    "tiempo": "1 h 45 min",
-   "foto": null,
+   "foto": "fotos/paella.jpg",
    "ingredientes": [
     {
      "cant": 1000,
