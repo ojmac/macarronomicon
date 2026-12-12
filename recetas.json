@@ -2581,6 +2581,145 @@
     "porque": "La acidez del tomate y la grasa del queso piden un tinto italiano fresco, con acidez y tanino suave; aguanta también la cecina.",
     "alt": "Tinto joven de tempranillo, o un rosado con cuerpo."
    }
+  },
+  {
+   "id": "truchas-rosa-mary",
+   "titulo": "Truchas a la Rosa Mary",
+   "categoria": "Pescados",
+   "descripcion": "Truchas enharinadas y doradas, al horno cubiertas de jamón, zanahoria y champiñón, con un majado de ajo, perejil, almendras, piñones y vino blanco.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "truchas limpias (unos 250 g cada una)"
+    },
+    {
+     "cant": 40,
+     "ud": "g",
+     "nombre": "harina para enharinar"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 120,
+     "ud": "g",
+     "nombre": "jamón serrano en dados (o bacon)"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en rodajas"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "champiñones laminados"
+    },
+    {
+     "seccion": "Majado"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "perejil fresco picado"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "almendras picadas"
+    },
+    {
+     "cant": 20,
+     "ud": "g",
+     "nombre": "piñones"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "vino blanco"
+    },
+    {
+     "nombre": "pimienta, una pizca"
+    },
+    {
+     "seccion": "Para el horno"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco para regar"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Precalentar",
+     "texto": "Horno a 170 °C, arriba y abajo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Jamón primero",
+     "texto": "En la sartén con el aceite, saltea el jamón (o el bacon) para que suelte sabor a la grasa. Sácalo y resérvalo.",
+     "seg": 120
+    },
+    {
+     "titulo": "Dorar las truchas",
+     "texto": "Salpimienta las truchas por dentro y por fuera, enharínalas y dóralas en la misma sartén por los dos lados. Pásalas a la bandeja de horno.",
+     "seg": 360
+    },
+    {
+     "titulo": "Zanahoria",
+     "texto": "En el mismo aceite, dora las rodajas de zanahoria. Sácalas.",
+     "seg": 300
+    },
+    {
+     "titulo": "Champiñones",
+     "texto": "Igual con los champiñones, hasta que suelten el agua y se doren. Sácalos.",
+     "seg": 240
+    },
+    {
+     "titulo": "Majado",
+     "texto": "En el mortero, maja el ajo, el perejil, las almendras, los piñones y la pimienta. Añade el vino y mezcla bien."
+    },
+    {
+     "titulo": "Montar la bandeja",
+     "texto": "Cubre las truchas con la zanahoria, los champiñones y el jamón. Reparte el majado por encima y riega con el vino blanco."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Hasta que la carne se separe fácil de la espina.",
+     "seg": 1800
+    }
+   ],
+   "notas": [
+    "Mejor con jamón que con bacon; si usas bacon, dóralo primero y aprovecha su grasa.",
+    "Ojo con la sal: el jamón ya sala, así que no te pases salpimentando las truchas.",
+    "Cantidades de jamón, majado y vino, orientativas: ajústalas a como las haces."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello de Valdeorras o del Bierzo",
+    "porque": "Cuerpo suficiente para el jamón y el majado de frutos secos, y frescura para la trucha.",
+    "alt": "Un tinto joven de mencía, ligeramente fresco."
+   }
   }
  ]
 }
