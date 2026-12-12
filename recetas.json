@@ -3517,6 +3517,114 @@
     "porque": "Plato de campo andaluz: el generoso seco aguanta el amargor de la tagarnina y el ajo.",
     "alt": "Blanco joven de verdejo."
    }
+  },
+  {
+   "id": "bolonesa-huerta",
+   "apodo": "La boloñesa que se coló en la huerta",
+   "titulo": "Salsa de carne con verduras para espaguetis",
+   "categoria": "Salsas y bases",
+   "descripcion": "Boloñesa de andar por casa: carne picada y panceta con zanahoria, cebolla, puerro y pimiento verde, todo en tomate a fuego lento.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": "fotos/bolonesa-huerta.jpg",
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada mixta (cerdo y ternera)"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "panceta o bacon en dados"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en dados pequeños"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro en tiras finas"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde italiano picado"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "tomate triturado"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "orégano, sal y pimienta"
+    },
+    {
+     "nombre": "chorrito de vino tinto (opcional)"
+    },
+    {
+     "seccion": "Para servir"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "espaguetis"
+    },
+    {
+     "nombre": "parmesano rallado"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Panceta",
+     "texto": "Dora la panceta en el aceite a fuego medio para que suelte la grasa.",
+     "seg": 180
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "Añade cebolla, puerro, zanahoria, pimiento y ajo. Pocha hasta que la cebolla esté blanda y la zanahoria empiece a ceder.",
+     "seg": 600
+    },
+    {
+     "titulo": "Carne",
+     "texto": "Sube el fuego, echa la carne y deshazla con la cuchara hasta que pierda el rosa. Si usas vino, mójalo ahora y deja que se evapore.",
+     "seg": 360
+    },
+    {
+     "titulo": "Tomate",
+     "texto": "Tomate triturado, orégano, sal y pimienta. Fuego bajo, removiendo de vez en cuando, hasta que espese y la zanahoria esté tierna. Si se seca, un poco de agua.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Pasta",
+     "texto": "Cuece los espaguetis en agua con sal, escurre guardando un cacillo de agua y mézclalos con la salsa en la sartén. Parmesano por encima.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Cuanto más tiempo a fuego bajo, más rica: aguanta 1 h sin problema.",
+    "Si el tomate está ácido, una pizca de azúcar.",
+    "Congela de maravilla en raciones."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Rioja o un Chianti",
+    "porque": "Fruta y acidez para el tomate y la carne, sin taninos que peleen.",
+    "alt": "Cerveza lager bien fría."
+   }
   }
  ]
 }
