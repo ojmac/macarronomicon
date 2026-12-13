@@ -10,7 +10,8 @@
   "Salsas y bases",
   "Verduras y guarniciones",
   "Carnes y salteados",
-  "Postres"
+  "Postres",
+  "Trucos de cocina"
  ],
  "recetas": [
   {
@@ -7434,6 +7435,49 @@
     "porque": "Cremoso para la nata y marino para el carabinero.",
     "alt": "Albariño"
    }
+  },
+  {
+   "id": "truco-cuchillos-oxido",
+   "apodo": "Cuchillos con lifting",
+   "titulo": "Cuchillos sin rastro de óxido",
+   "categoria": "Trucos de cocina",
+   "descripcion": "Del cuaderno: para quitar el óxido de las hojas de los cuchillos con media cebolla y azúcar, y protegerlos después con un paño con aceite.",
+   "raciones": 1,
+   "unidad": "vez",
+   "tiempo": "5 min",
+   "foto": null,
+   "fija": true,
+   "ingredientes": [
+    {
+     "cant": 0.5,
+     "nombre": "cebolla cortada por la mitad"
+    },
+    {
+     "nombre": "azúcar en polvo (glas)"
+    },
+    {
+     "nombre": "unas gotas de aceite"
+    },
+    {
+     "cant": 1,
+     "nombre": "paño limpio"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Frotar",
+     "texto": "Impregna de azúcar en polvo la cara cortada de la media cebolla y frota con ella varias veces la hoja del cuchillo, desde el mango hacia la punta."
+    },
+    {
+     "titulo": "Aceitar",
+     "texto": "Humedece levemente un paño en aceite y pásalo por el filo de los cuchillos. Quedan como nuevos."
+    }
+   ],
+   "notas": [
+    "Del cuaderno.",
+    "Funciona con el óxido superficial (manchitas). Si está más agarrado, pasta de bicarbonato con unas gotas de agua o un rato en vinagre, y luego el paño con aceite.",
+    "Lava y seca bien el cuchillo antes de volver a usarlo con comida."
+   ]
   }
  ]
 }
