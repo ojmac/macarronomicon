@@ -756,7 +756,8 @@
     "vino": "Somontano tinto joven (moristel o garnacha)",
     "porque": "Vino de la misma tierra, fresco y frutal para cortar la grasa de la casquería.",
     "alt": "Rosado de Somontano bien frío."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "lubina",
@@ -1420,7 +1421,8 @@
     "vino": "Fino o manzanilla bien fríos",
     "porque": "Para tomarlo en lonchas finas como aperitivo: la sal y el pimentón piden un generoso seco.",
     "alt": "Tinto joven de la Vera o un vermut."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "tomate-frito",
@@ -2299,7 +2301,8 @@
     "vino": "Chablis o un Albariño de Rías Baixas",
     "porque": "Acidez y mineralidad que acompañan al limón y a la grasa del salmón sin tapar las hierbas.",
     "alt": "Cava brut nature o champán."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "salmon-ahumado",
@@ -2391,7 +2394,8 @@
     "vino": "Cava brut nature o champán",
     "porque": "La burbuja y la acidez limpian la grasa y el humo; el clásico de Navidad.",
     "alt": "Fino o manzanilla muy fríos, o un Riesling seco."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "gazpacho",
@@ -2492,7 +2496,8 @@
     "vino": "Fino o manzanilla muy fríos",
     "porque": "La sal y la punta salina del generoso van de lujo con el tomate y el vinagre.",
     "alt": "Un Verdejo joven, o cerveza bien fría."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "melanzane",
@@ -2608,7 +2613,8 @@
     "vino": "Chianti Classico o Montepulciano d'Abruzzo",
     "porque": "La acidez del tomate y la grasa del queso piden un tinto italiano fresco, con acidez y tanino suave; aguanta también la cecina.",
     "alt": "Tinto joven de tempranillo, o un rosado con cuerpo."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "truchas-rosa-mary",
@@ -2747,7 +2753,8 @@
     "vino": "Godello de Valdeorras o del Bierzo",
     "porque": "Cuerpo suficiente para el jamón y el majado de frutos secos, y frescura para la trucha.",
     "alt": "Un tinto joven de mencía, ligeramente fresco."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "judias-catalana",
@@ -2848,7 +2855,8 @@
     "vino": "Tinto joven del Penedès o de Montsant (garnacha)",
     "porque": "Fruta y frescura para la grasa del bacon y la butifarra, sin tapar la judía.",
     "alt": "Un blanco con cuerpo de xarel·lo, o cerveza."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "risotto-boletus",
@@ -3220,7 +3228,8 @@
     "vino": "Godello con barrica o un Chardonnay de Borgoña",
     "porque": "Cuerpo y untuosidad para la nata, con frescura para que la miel no empalague.",
     "alt": "Riesling semiseco."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "moje-majao",
@@ -3319,7 +3328,8 @@
     "vino": "Blanco de Ribera del Guadiana (pardina o cayetana)",
     "porque": "Vino de la tierra, fresco y ligero para el vinagre y la verdura cruda.",
     "alt": "Cerveza bien fría o un fino."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "filetes-parmesana",
@@ -3440,7 +3450,8 @@
     "vino": "Chianti o un tinto joven de Mencía",
     "porque": "Fruta y acidez para el tomate y el queso, sin tapar el rebozado.",
     "alt": "Una cerveza lager bien fría."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "revuelto-tagarninas",
@@ -3522,7 +3533,8 @@
     "vino": "Manzanilla o fino",
     "porque": "Plato de campo andaluz: el generoso seco aguanta el amargor de la tagarnina y el ajo.",
     "alt": "Blanco joven de verdejo."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "bolonesa-huerta",
@@ -3630,7 +3642,8 @@
     "vino": "Tinto joven de Rioja o un Chianti",
     "porque": "Fruta y acidez para el tomate y la carne, sin taninos que peleen.",
     "alt": "Cerveza lager bien fría."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "lasana-berenjena",
@@ -3773,7 +3786,8 @@
     "vino": "Tinto con algo de crianza: Ribera del Duero roble o Montepulciano d'Abruzzo",
     "porque": "Tiene cuerpo para la carne y la bechamel, y la fruta le va bien al comino y a la berenjena.",
     "alt": "Garnacha joven."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "guiso-ternera",
@@ -4136,7 +4150,8 @@
     "vino": "Rioja joven (cosechero, maceración carbónica)",
     "porque": "Si el plato es riojano, el vino también: frutal y fresco, limpia la grasa del chorizo.",
     "alt": "Garnacha joven."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "cocido",
@@ -4292,7 +4307,8 @@
     "vino": "Tinto joven o roble de Madrid o Jumilla",
     "porque": "Plato de mucha grasa y sabor: pide un tinto franco con fruta y frescura.",
     "alt": "Clarete."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "sarmale",
@@ -4432,7 +4448,9 @@
     "vino": "Fetească neagră rumana, o un tinto joven de mencía",
     "porque": "Fruta roja y buena acidez para el ahumado y la col agria.",
     "alt": "Cerveza lager fría, como se toma allí."
-   }
+   },
+   "web": "casa",
+   "origen": "De mis amigas rumanas"
   },
   {
    "id": "mici",
@@ -4534,7 +4552,9 @@
     "vino": "Lager rubia bien fría",
     "porque": "En Rumanía los mici van siempre con cerveza y mostaza.",
     "alt": "Tinto joven y ligero."
-   }
+   },
+   "web": "casa",
+   "origen": "De mis amigas rumanas"
   },
   {
    "id": "bacalao-pilpil",
@@ -4701,7 +4721,9 @@
     "vino": "Txakoli o godello",
     "porque": "Acidez para el pil-pil y algo de cuerpo para la fritada.",
     "alt": "Rosado de Navarra."
-   }
+   },
+   "web": "casa",
+   "origen": "Nuestra versión del clásico"
   },
   {
    "id": "brocoli-ostras-huevo",
@@ -4977,7 +4999,8 @@
     "vino": "Albariño",
     "porque": "Su acidez y su punto cítrico equilibran el dulce de la miel y lo salado de la salsa.",
     "alt": "Una cerveza tostada."
-   }
+   },
+   "web": "casa"
   },
   {
    "id": "zarzuela-pescados",
@@ -5544,7 +5567,8 @@
     "vino": "Fino de Montilla-Moriles",
     "porque": "El clásico con almendra y azafrán: seco, salino y con cuerpo para la gallina.",
     "alt": "Blanco con crianza de Rioja"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "lenguas-cordero",
@@ -5637,7 +5661,8 @@
     "vino": "Tinto joven de Toro o Ribera",
     "porque": "Con fruta y algo de cuerpo para la salsa de tomate y la manteca.",
     "alt": "Garnacha de Campo de Borja"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "besugo-horno-abuela",
@@ -5719,7 +5744,8 @@
     "vino": "Albariño (Rías Baixas)",
     "porque": "Fresco y cítrico, como el limón del besugo.",
     "alt": "Txakoli"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "truchas-montanesa",
@@ -5872,7 +5898,8 @@
     "vino": "Verdejo (Rueda)",
     "porque": "Fresco y herbáceo para la judía; aguanta el jamón.",
     "alt": "Rosado de Navarra"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "salsa-budin-verduras",
@@ -5932,7 +5959,8 @@
    "notas": [
     "Receta de la abuela Emiliana, de su cuaderno.",
     "Con 1 cucharada de harina queda para napar; con 2, más espesa, para gratinar."
-   ]
+   ],
+   "web": "emiliana"
   },
   {
    "id": "pimientos-rellenos-abuela",
@@ -6033,7 +6061,8 @@
     "vino": "Tinto joven de Rioja",
     "porque": "Frutal y fácil, va con la carne y el pimiento sin taparlos.",
     "alt": "Mencía del Bierzo"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "pastel-bimbollo",
@@ -6124,7 +6153,8 @@
     "vino": "Moscatel de Málaga",
     "porque": "Dulce y fresco, aguanta el chocolate y la nata.",
     "alt": "Pedro Ximénez muy frío o un café"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "ensalada-fiesta",
@@ -7581,7 +7611,8 @@
     "vino": "Tinto joven de Rioja",
     "porque": "Frutal para la carne y el tomate.",
     "alt": "Garnacha"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "almejas-marinera-abuela",
@@ -7660,7 +7691,8 @@
     "vino": "Albariño",
     "porque": "Marino y fresco para la almeja.",
     "alt": "Txakoli"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "mejillones-guindilla-abuela",
@@ -7716,7 +7748,8 @@
     "vino": "Blanco de Valencia (merseguera)",
     "porque": "Ligero y fresco para el picante.",
     "alt": "Albariño"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "champinones-ajillo-abuela",
@@ -7771,7 +7804,8 @@
     "vino": "Verdejo",
     "porque": "Fresco para el ajo.",
     "alt": "Rosado"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "croquetas-gallina-abuela",
@@ -7865,7 +7899,8 @@
     "vino": "Godello",
     "porque": "Cremoso para la bechamel.",
     "alt": "Cava brut"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "patatas-guisadas-abuela",
@@ -7947,7 +7982,8 @@
     "vino": "Tinto joven",
     "porque": "Sencillo para un guiso sencillo.",
     "alt": "Caña"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "rosquillas-abuela",
@@ -8026,7 +8062,8 @@
     "vino": "Moscatel o anís",
     "porque": "Clásico con rosquillas.",
     "alt": "Café con leche"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "brazo-gitano-galletas-abuela",
@@ -8107,7 +8144,8 @@
     "vino": "Pedro Ximénez",
     "porque": "Chocolate con chocolate.",
     "alt": "Café"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "tarta-manzana-abuela",
@@ -8183,7 +8221,8 @@
     "vino": "Moscatel",
     "porque": "Manzana y caramelo piden algo dulce y fresco.",
     "alt": "Sidra natural"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "vinagreta-huevo-abuela",
@@ -8246,7 +8285,8 @@
     "vino": "Albariño",
     "porque": "Para el marisco que acompaña.",
     "alt": "Cava"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "almejas-lorenzo",
@@ -8302,7 +8342,8 @@
     "vino": "Albariño",
     "porque": "Marino y fresco.",
     "alt": "Verdejo"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "besugo-patatas-abuela",
@@ -8383,7 +8424,8 @@
     "vino": "Albariño",
     "porque": "Para el besugo y la salsa suave.",
     "alt": "Txakoli"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "patatas-caldillo-abuela",
@@ -8455,7 +8497,8 @@
     "vino": "Tinto joven",
     "porque": "Sencillo para un plato humilde.",
     "alt": "Caña"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "arroz-olla-abuela",
@@ -8550,7 +8593,8 @@
     "vino": "Tinto joven de Valencia o Utiel-Requena",
     "porque": "Arroz de casa, vino de casa.",
     "alt": "Rosado"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "pollo-cebolla-abuela",
@@ -8609,7 +8653,8 @@
     "vino": "Blanco con crianza de Rioja",
     "porque": "Cuerpo para el pollo y la cebolla dulce.",
     "alt": "Tinto joven"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "pescadilla-salsa-patata-abuela",
@@ -8674,7 +8719,8 @@
     "vino": "Albariño",
     "porque": "Fresco para el pescado blanco.",
     "alt": "Verdejo"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "albondigas-abuela",
@@ -8776,7 +8822,8 @@
     "vino": "Tinto joven de Ribera",
     "porque": "Frutal para la carne en salsa.",
     "alt": "Rioja joven"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "sardinas-escabeche-abuela",
@@ -8869,7 +8916,8 @@
     "vino": "Fino",
     "porque": "Seco y salino, aguanta el vinagre.",
     "alt": "Verdejo"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "filetes-empanados-abuela",
@@ -8931,7 +8979,8 @@
     "vino": "Tinto joven de Ribera",
     "porque": "Frutal para el empanado.",
     "alt": "Rioja joven"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "esparragos-tomate-abuela",
@@ -9011,7 +9060,8 @@
     "vino": "Verdejo",
     "porque": "Herbáceo como el espárrago.",
     "alt": "Rosado"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "huevos-chinos-abuela",
@@ -9079,7 +9129,8 @@
     "vino": "Cava brut",
     "porque": "Aperitivo de fiesta.",
     "alt": "Vermut"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "col-rehogada-abuela",
@@ -9144,7 +9195,8 @@
     "vino": "Blanco joven",
     "porque": "Ligero para la verdura.",
     "alt": "Sidra"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "bacalao-tomate-abuela",
@@ -9241,7 +9293,8 @@
     "vino": "Tinto joven",
     "porque": "El tomate y el pimiento lo aguantan bien.",
     "alt": "Rosado de Navarra"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "pisto-calabacin-abuela",
@@ -9298,7 +9351,8 @@
     "vino": "Tinto joven de La Mancha",
     "porque": "Pisto manchego, vino manchego.",
     "alt": "Rosado"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "huevos-flamenca-abuela",
@@ -9455,7 +9509,8 @@
     "vino": "Cava brut",
     "porque": "Clásico de aperitivo.",
     "alt": "Fino"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "vendimiador-abuela",
@@ -9527,7 +9582,8 @@
     "vino": "Tinto joven del año",
     "porque": "De vendimia, claro.",
     "alt": "Rosado"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "tarta-frutas-abuela",
@@ -9597,7 +9653,8 @@
     "vino": "Moscatel",
     "porque": "Fruta y mantequilla.",
     "alt": "Té"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "flan-fresa-abuela",
@@ -9669,7 +9726,8 @@
     "vino": "Moscatel",
     "porque": "Fresa y caramelo.",
     "alt": "Cava semiseco"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "espuma-pera-abuela",
@@ -9734,7 +9792,8 @@
     "vino": "Moscatel",
     "porque": "Fruta y dulzor suave.",
     "alt": "Sidra"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "souffle-manzana-abuela",
@@ -9868,7 +9927,8 @@
     "vino": "El mismo vino dulce",
     "porque": "Repite el de las capas.",
     "alt": "Cava semiseco"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "manzanas-miel-abuela",
@@ -9919,7 +9979,8 @@
     "vino": "Moscatel",
     "porque": "Clásico con manzana asada.",
     "alt": "Sidra dulce"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "compota-ciruelas-abuela",
@@ -9984,7 +10045,8 @@
     "vino": "Pedro Ximénez",
     "porque": "Pasa con pasa.",
     "alt": "Café"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "compota-platanos-abuela",
@@ -10040,7 +10102,8 @@
     "vino": "Moscatel",
     "porque": "Fruta madura.",
     "alt": "Té"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "mermelada-platano-abuela",
@@ -10097,7 +10160,8 @@
     "vino": "—",
     "porque": "Para el desayuno o la tostada.",
     "alt": "Té"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "bizcocho-nata-abuela",
@@ -10172,7 +10236,8 @@
     "vino": "Moscatel",
     "porque": "Bizcocho de casa.",
     "alt": "Café con leche"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "pescadilla-cacerola-abuela",
@@ -10254,7 +10319,8 @@
     "vino": "Albariño",
     "porque": "Limón y pescado blanco.",
     "alt": "Verdejo"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "confitura-fresa-abuela",
@@ -10310,7 +10376,8 @@
     "vino": "—",
     "porque": "Para tostadas, yogur o la tarta de frutas.",
     "alt": "—"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "carne-cacerola-abuela",
@@ -10404,7 +10471,8 @@
     "vino": "Rioja crianza",
     "porque": "Guiso de carne de siempre.",
     "alt": "Ribera joven"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "vichyssoise-abuela",
@@ -10793,7 +10861,8 @@
     "vino": "Verdejo",
     "porque": "Verdura y bacalao.",
     "alt": "Agua con gas"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "huevos-serrin-abuela",
@@ -10878,7 +10947,8 @@
     "vino": "Fino",
     "porque": "Atún y huevo, de aperitivo.",
     "alt": "Cerveza"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "perdices-escabechadas-abuela",
@@ -10968,7 +11038,8 @@
     "vino": "Tinto de Toledo o Méntrida",
     "porque": "Caza y escabeche castellanos.",
     "alt": "Amontillado"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "pollo-asado-abuela",
@@ -11037,7 +11108,8 @@
     "vino": "Godello con crianza",
     "porque": "Pollo asado con limón.",
     "alt": "Tinto joven"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "calamares-rellenos-abuela",
@@ -11155,7 +11227,8 @@
     "vino": "Albariño",
     "porque": "Calamar y tomate.",
     "alt": "Rosado"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "repollo-salchichas-abuela",
@@ -11245,7 +11318,8 @@
     "vino": "Cerveza de trigo",
     "porque": "Es casi un chucrut.",
     "alt": "Blanco riesling"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "perdices-estofadas-abuela",
@@ -11328,7 +11402,8 @@
     "vino": "Rioja reserva",
     "porque": "Caza estofada.",
     "alt": "Ribera crianza"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "truchas-escabechadas-abuela",
@@ -11408,7 +11483,8 @@
     "vino": "Rueda verdejo",
     "porque": "Escabeche y pescado de río.",
     "alt": "Manzanilla"
-   }
+   },
+   "web": "emiliana"
   },
   {
    "id": "ternera-riojana-abuela",

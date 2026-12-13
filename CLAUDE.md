@@ -47,3 +47,8 @@ Cuando Óscar mande una foto de un plato: guárdala como `fotos/<id>.jpg` (JPEG,
 - `recetas.json` y `fotos/` no necesitan subir la versión (se piden a la red primero).
 - Mobile-first, tema negro, Poppins + Cormorant Garamond itálica, acento dorado. Mantén el estilo.
 - Valida antes de subir: `node -e "JSON.parse(require('fs').readFileSync('recetas.json','utf8'))"`.
+
+## Web pública Casa Macarrón
+- `"web": "emiliana"` (sección El cuaderno de Emiliana) o `"web": "casa"` (La cocina de casa) marca las recetas que salen en la web pública (repo aparte `casa-macarron`). Sin `web` = solo privada.
+- `"origen"`: etiqueta opcional de procedencia (p. ej. "De mis amigas rumanas").
+- No marques para la web recetas que parezcan copiadas de libros o revistas, ni las muy estándar; pregunta a Óscar si dudas.
