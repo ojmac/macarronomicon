@@ -2046,7 +2046,7 @@
    "apodo": "Ternera Wok'n'Roll",
    "titulo": "Ternera con verduras en salsa de ostras",
    "categoria": "Carnes y salteados",
-   "descripcion": "Salteado cantonés con pimiento verde, cebolla, champiñón y apio, con la salsa de ostras bien presente: en la marinada, en la salsa y un toque final.",
+   "descripcion": "Salteado cantonés con brócoli, pimiento verde, cebolla y champiñón. Versión de casa, con aceite de oliva y harina en vez de maicena.",
    "raciones": 3,
    "unidad": "raciones",
    "tiempo": "40 min",
@@ -2058,22 +2058,14 @@
      "nombre": "ternera (falda, babilla o entrecot) en tiras finas"
     },
     {
-     "seccion": "Marinada"
-    },
-    {
-     "cant": 1,
+     "cant": 1.5,
      "ud": "cda",
-     "nombre": "salsa de ostras"
-    },
-    {
-     "cant": 1,
-     "ud": "cda",
-     "nombre": "salsa de soja"
+     "nombre": "salsa de soja (para marinar)"
     },
     {
      "cant": 3,
      "ud": "cdta",
-     "nombre": "harina"
+     "nombre": "harina (para marinar)"
     },
     {
      "cant": 0.25,
@@ -2081,10 +2073,12 @@
      "nombre": "bicarbonato (opcional, para ablandar)"
     },
     {
-     "seccion": "Verduras"
+     "cant": 200,
+     "ud": "g",
+     "nombre": "brócoli en ramilletes"
     },
     {
-     "cant": 3,
+     "cant": 2,
      "nombre": "pimientos verdes en tiras o dados grandes"
     },
     {
@@ -2092,13 +2086,9 @@
      "nombre": "cebolla grande en gajos"
     },
     {
-     "cant": 400,
+     "cant": 300,
      "ud": "g",
      "nombre": "champiñones en láminas gruesas"
-    },
-    {
-     "cant": 2,
-     "nombre": "ramas de apio en diagonal (o 1 puerro en rodajas)"
     },
     {
      "cant": 4,
@@ -2118,12 +2108,12 @@
      "seccion": "Salsa"
     },
     {
-     "cant": 6,
+     "cant": 5,
      "ud": "cda",
      "nombre": "salsa de ostras"
     },
     {
-     "cant": 1,
+     "cant": 1.5,
      "ud": "cda",
      "nombre": "salsa de soja"
     },
@@ -2138,28 +2128,25 @@
      "nombre": "harina"
     },
     {
-     "cant": 120,
+     "cant": 150,
      "ud": "ml",
      "nombre": "agua"
-    },
-    {
-     "seccion": "Para terminar"
-    },
-    {
-     "cant": 1,
-     "ud": "cda",
-     "nombre": "salsa de ostras (opcional)"
     }
    ],
    "pasos": [
     {
      "titulo": "Marinar la carne",
-     "texto": "Corta la ternera fina y a contrafibra. Mézclala con la salsa de ostras, la soja, la harina y el bicarbonato.",
+     "texto": "Corta la ternera fina y a contrafibra. Mézclala con la soja, la harina y el bicarbonato.",
      "seg": 900
     },
     {
      "titulo": "Preparar la salsa",
-     "texto": "En un vaso, mezcla la salsa de ostras, la soja, el azúcar, la harina y el agua hasta que no queden grumos."
+     "texto": "En un vaso, mezcla salsa de ostras, soja, azúcar, harina y agua hasta que no queden grumos."
+    },
+    {
+     "titulo": "Escaldar el brócoli",
+     "texto": "En agua hirviendo con sal, hasta que esté verde intenso y aún crujiente. Escurre.",
+     "seg": 90
     },
     {
      "titulo": "Sellar la ternera",
@@ -2172,31 +2159,31 @@
      "seg": 180
     },
     {
-     "titulo": "Apio, cebolla y pimiento",
-     "texto": "El resto del aceite, el apio (o el puerro), la cebolla y el pimiento a fuego fuerte. Que queden crujientes.",
-     "seg": 150
+     "titulo": "Cebolla y pimiento",
+     "texto": "El resto del aceite, cebolla y pimiento a fuego fuerte. Que queden crujientes.",
+     "seg": 120
     },
     {
      "titulo": "Ajo y jengibre",
-     "texto": "Añade el ajo y el jengibre y saltea solo hasta que huelan.",
+     "texto": "Añade ajo y jengibre y saltea solo hasta que huelan, sin quemarlos.",
      "seg": 30
     },
     {
      "titulo": "Juntar y ligar",
-     "texto": "Vuelve la carne. Remueve la salsa (la harina se va al fondo) y viértela. Saltea hasta que espese y brille, unos segundos más que con maicena para que no sepa a harina.",
+     "texto": "Vuelve la carne y el brócoli. Remueve la salsa (la harina se va al fondo) y viértela. Saltea hasta que espese y brille, unos segundos más que con maicena para que no sepa a harina.",
      "seg": 90
     },
     {
-     "titulo": "Toque final",
-     "texto": "Fuera del fuego, una cucharada más de salsa de ostras por encima si la quieres aún más intensa. Mezcla y sirve con arroz basmati."
+     "titulo": "Servir",
+     "texto": "Enseguida, con arroz basmati blanco."
     }
    ],
    "notas": [
-    "Para que sepa mucho a ostras: va en la marinada, en la salsa con menos agua y un toque al final. La soja se queda en lo justo para que no se pase de sal.",
-    "Prueba antes del toque final: la salsa de ostras ya es salada.",
-    "Con brócoli: 200 g escaldados 90 s, y un pimiento menos.",
+    "Sin brócoli: sáltate el paso de escaldarlo y pon un pimiento más o 100 g más de champiñón. El resto, igual.",
+    "La salsa de ostras ya es salada: prueba antes de añadir más soja.",
     "Con maicena: la mitad de cantidad que de harina, y la salsa queda más brillante.",
-    "Si tienes aceite de sésamo, 1 cdta al apagar el fuego."
+    "Si tienes aceite de sésamo, 1 cdta al apagar el fuego.",
+    "Acompaña con el arroz basmati blanco suelto (pon 250 g para 3)."
    ],
    "maridaje": {
     "tipo": "Tinto",
