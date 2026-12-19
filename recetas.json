@@ -757,8 +757,7 @@
     "vino": "Somontano tinto joven (moristel o garnacha)",
     "porque": "Vino de la misma tierra, fresco y frutal para cortar la grasa de la casquería.",
     "alt": "Rosado de Somontano bien frío."
-   },
-   "web": "casa"
+   }
   },
   {
    "id": "lubina",
@@ -4361,9 +4360,7 @@
     "vino": "Fetească neagră rumana, o un tinto joven de mencía",
     "porque": "Fruta roja y buena acidez para el ahumado y la col agria.",
     "alt": "Cerveza lager fría, como se toma allí."
-   },
-   "web": "casa",
-   "origen": "De mis amigas rumanas"
+   }
   },
   {
    "id": "mici",
@@ -4465,9 +4462,7 @@
     "vino": "Lager rubia bien fría",
     "porque": "En Rumanía los mici van siempre con cerveza y mostaza.",
     "alt": "Tinto joven y ligero."
-   },
-   "web": "casa",
-   "origen": "De mis amigas rumanas"
+   }
   },
   {
    "id": "bacalao-pilpil",
@@ -4636,7 +4631,7 @@
     "alt": "Rosado de Navarra."
    },
    "web": "casa",
-   "origen": "Nuestra versión del clásico"
+   "origen": "A mi estilo"
   },
   {
    "id": "brocoli-ostras-huevo",
